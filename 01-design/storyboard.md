@@ -13,6 +13,16 @@
 | ![Courtyard Sanctuary](../02-art-and-audio/references/01-courtyard-sanctuary.jpg) | ![Frozen Lightning Fusion](../02-art-and-audio/references/02-frozen-lightning-fusion.jpg) |
 | **Scene 6 · Adaptive Zombies Flank** | **Scene 8 · The Root-Crusher Boss** |
 | ![Adaptive Flank](../02-art-and-audio/references/03-adaptive-flank.jpg) | ![The Root-Crusher Boss](../02-art-and-audio/references/04-root-crusher-boss.jpg) |
+| **Scene 9A · Dawn Bloom Victory (Daisy Pot!)** | **Scene 9B · Morning Wake-Up Ending (Firefly!)** |
+| ![Dawn Bloom Victory](../02-art-and-audio/references/06-dawn-bloom-victory.jpg) | ![Morning Wake-Up Ending](../02-art-and-audio/references/07-morning-wakeup-ending.jpg) |
+
+### 3D Modeling Lineup Sheets
+- **Plants & Hybrids** (`Sunflower`, `Ice Flower`, `Electric Vine`, `Frozen Lightning`, `Storm Bloom`):  
+  ![Plant Lineup Sheet](../02-art-and-audio/references/08-plant-lineup-sheet.jpg)
+- **Zombies** (`Normal`, `Runner`, `Adaptive`, `Plant Destroyer`):  
+  ![Zombie Lineup Sheet](../02-art-and-audio/references/09-zombie-lineup-sheet.jpg)
+- **Seed Blaster Blueprint** (Side · 3/4 · Rear 5-Bar Crystal Charge Gauge):  
+  ![Seed Blaster Blueprint](../02-art-and-audio/references/10-seed-blaster-blueprint.jpg)
 
 ---
 

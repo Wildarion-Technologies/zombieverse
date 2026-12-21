@@ -4,6 +4,18 @@
 
 ---
 
+## The 5-Rung Playable Ladder *(Golden Solo-Dev Rule: Hit Rung 4 with Simple Shapes BEFORE Polishing Art!)*
+
+| Rung | Playable Quest 2 Goal | Done When… |
+|---|---|---|
+| **Rung 1 — Greybox VR Box** | Empty Unity 6 + OpenXR + **cube bedroom** + **cube porch/yard** + smooth blink fade | You blink to sleep & wake on the porch at `72 Hz`! |
+| **Rung 2 — Shooting Feels Great** | Capsule zombies marching at porch + **Seed Blaster** charge bar, recoil & pop VFX | Shooting 10 grey capsules feels genuinely *addictive*! |
+| **Rung 3 — Plant, Grow & Bloom** | Seed pouch + 6 plots + dirt-to-green shader + **Sunflower orbs**, **Ice Flower**, **Electric Vine** | You turn an empty yard green and defend it with plants! |
+| **Rung 4 — Complete Game Loop** | **`Frozen Lightning` + `Storm Bloom`**, local **Adaptive AI**, **Root-Crusher**, **Victory/Nightmare Wake-Up**, **`EXIT`** | Full **11-min game playable start-to-finish**! |
+| **Rung 5 — Art, Audio & Launch** | Swap stylized Blender/free models, baked lighting, mono 3D SFX, `Flicker`, Windowsill Sunflower, trailer | Real testers playing on **SideQuest + itch.io**! |
+
+---
+
 ## 24-Week Schedule
 
 | Weeks | Phase | Deliverable |

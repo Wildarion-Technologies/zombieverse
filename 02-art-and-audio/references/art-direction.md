@@ -26,7 +26,17 @@ Drop moodboard images, concept sketches, color swatches, and generated storyboar
 
 ---
 
-## 3. Meta Quest Standalone Asset Budgets *(Target Guidelines)*
+## 3. Quest 2 Look-Dev Secrets (`72 Hz` Without Heavy Graphics!)
+
+1. **Baked Soft Lighting + 1 Dynamic Sun Light:** Bake cozy shadows/AO onto the bedroom walls, wooden cottage, fence, and hedges (`0` runtime cost!). Only the player, zombies, and particles use dynamic lighting.
+2. **Shared Gradient Palette Atlas (`256×256`):** Paint props, plants, and zombies using **1–2 crisp gradient/palette atlas textures** instead of dozens of heavy `2K` files → cohesive Pixar-like look, tiny APK, ultra-low draw calls.
+3. **Fake Rim Glow Instead of Heavy Bloom:** Skip expensive full-screen URP Bloom on Quest 2. Add a lightweight unlit Fresnel rim glow on orange weak points, cyan frost, and purple crystals — *glows crisply at `72 Hz`!*
+4. **Dirt → Green Lawn Blend Shader (`0.0 → 1.0`):** One float parameter smoothly ripples dead brown soil into bright green grass as each seed is planted!
+5. **Contrast Hierarchy (Zero Visual Mud):** Calm cool-dark greens (`#1B4D3E`) for background hedges, muted slate-brown (`#2F2A33`) for soil, **saturated bright Orange / Cyan / Electric Purple** only on interactive gameplay elements!
+
+---
+
+## 4. Meta Quest 2 Standalone Asset Budgets *(Target Guidelines)*
 
 | Asset Type | Max Triangles | Texture Size | Material / Shader Rule |
 |---|---|---|---|
@@ -46,11 +56,17 @@ Drop moodboard images, concept sketches, color swatches, and generated storyboar
 
 ---
 
-## 4. Audio Direction & Spatial Spec
+## 5. Audio & "Juice" Haptic Matrix *(Free CC0 SFX via Freesound + Audacity)*
 
 - **Format:** Mono `.wav` (`44.1 kHz`) for all 3D spatialized sound effects (required for accurate HRTF directional positioning); Stereo `.ogg` for ambient wind/music beds.
-- **Essential Signature Audio Layers:**
-  - *Behind-player warnings:* Crisp twig snap, gravel crunch, fast runner panting.
-  - *Blaster feedback:* Punchy organic *thwip* + crisp headshot bell pop.
-  - *Plant identity:* Harp chime (Sunflower), icy shimmer (Ice Flower), crisp electric crackle (Electric Vine), thunder-glass chord (Frozen Lightning).
-  - *Dynamic World:* Calm birdsong/breeze crossfades smoothly into deep purple drone & distant creaking timber during Waves 4–5.
+
+| Moment | Visual Juice | Audio Layer | Haptic Feel |
+|---|---|---|---|
+| **Plant Seed** | Dirt pop + bouncy squash-stretch (`1.15× → 1.0×`) | Soft soil *thump* + rising 4-note wooden marimba | Warm soft pulse (`0.25`) |
+| **Shoot Blaster** | Quick barrel kick + golden leaf puff | Snappy organic *thwip* + crisp glass chime on headshot | Tight recoil tick (`0.45`, `45ms`) |
+| **Hybrid Fusion** | Plants spiral up + `0.08s` hitstop flash + arc crackle | Rising synth swell → glass-crack + thunder pop | Dual-controller wave (`0.2 → 0.9`) |
+| **Behind/Side Threat** | `Flicker` zips near lane + lantern flips purple | **Mono 3D HRTF** twig snap & gravel crunch! | Urgent tap if `< 2.5m` |
+| **Boss Weak-Point Hit** | Orange spark burst + white rim flash | Deep resonant bell ring | Punchy bass pop (`0.7`) |
+| **Morning Wake Up** | Eyelid blink fade + dust motes in sunbeam | Soft birdsong + gentle music-box chord | Warm gentle flutter |
+
+- **Dynamic Mood:** Calm birdsong/breeze crossfades smoothly into low purple drone & creaking timber during Waves 4–5, then blooms into triumphant sunrise music at Dawn Bloom!

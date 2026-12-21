@@ -6,9 +6,20 @@
 
 ---
 
-## 1. The Core Premise (In One Breath)
+## 1. The Core Premise (Heart + Hook)
 
-You go to sleep inside your quiet bedroom and wake up inside a vivid dream: standing on the front porch of a simple cozy house facing an **empty dirt garden**. You **plant seeds to make it grow and bloom** — until dusk falls, the dream twists electric purple, and **zombies march toward your house**. Guard the porch, fuse hybrid plants, hunt the horde yourself in first-person VR, beat the giant boss, and **wake back up to morning light**… *with a single glowing flower sitting on your bedroom windowsill.*
+On your real bedroom windowsill sits a **dry, empty clay pot** beside a **faded framed photo** and a dusty seed packet that reads: **`"Try again."`**
+
+You fall asleep wishing you could bring the garden back to life — and wake up inside a vivid dream, standing on the wooden porch of a simple cozy house facing an **empty dirt yard**. First you **plant seeds to make it grow and bloom**. Then dusk falls, your fears creep in as **electric-purple dream fog**, and **playful stylized zombies** march toward your house door. Defend the porch in **first-person Plants vs. Zombies VR**, fuse hybrid plants, outsmart the adapting nightmare, free the **Root-Crusher** oak stump's blazing orange heart, and **wake back up to golden morning light** — *to find that exact dead clay pot on your windowsill now glowing alive with the Sunflower you saved.*
+
+> **Architecture Consistency Lock:** Night 1 (`MVP`) uses ONE cohesive visual style — **Cozy Wooden Cottage + Picket Fence + Deep-Green Hedges** (matching `00`, `05`, `06`, `07`). The taller **Stone Glasshouse Arches** (`01`/`04` wings) are reserved for **Night 2 (Conservatory Expansion)**!
+
+---
+
+## 1.5 Three "Micro-Story" Wooden Notes *(5 Words Each — Zero Essays in VR)*
+1. **Bedroom seed packet:** *"One seed beats the dark."*
+2. **Porch post (Dusk):** *"Don't let them reach home."*
+3. **Morning Victory card:** *"You brought the garden back."*
 
 ---
 
@@ -36,9 +47,9 @@ flowchart LR
 ### Location 1 — *The Cozy Bedroom* (`Bedroom_Hub` — Menu & Ending)
 - Small, warm, inviting room (super low poly — instant load on Quest 2!).
 - **Bed + Glowing Pillow** → Start / Sleep into the dream.
-- **Wide Window** → Shows calm moonlit empty yard before play; shows **golden blooming sunlight** after victory!
-- **Nightstand Alarm Clock** → Clean `EXIT GAME`.
-- **Windowsill Trophy Shelf** → Starts empty; **every dream victory leaves a real flower behind** *(the "Was it really just a dream?" twist!)*.
+- **Nightstand** → **Faded framed photo** + **empty dry clay pot** (`"Try again."` seed packet) + **Alarm Clock** (`EXIT GAME`).
+- **Wide Window** → Shows calm moonlit empty yard before play; shows **golden blooming sunlight + single drifting firefly (`Flicker`!)** after victory!
+- **Windowsill Trophy Shelf** → Once-dead pot springs to life after Night 1; **every dream victory adds a glowing flower** *(the "Was it really just a dream?" twist!)*.
 
 ### Location 2 — *The Dream House & Empty Garden* (`GardenArena`)
 - **Simple Cozy House** sits right behind you — its **Front Porch Door** is what you protect!
@@ -89,6 +100,7 @@ flowchart LR
 
 ## 6. Why Players Will Remember This (Emotional Micro-Moments)
 
-1. **"It Was Empty… I Built This!"** — Starting with bare dirt and personally turning it green before the fight makes you *actually care* about protecting your plants and house.
-2. **Funny/Sweet Zombie Touches** — One zombie tilts its watering can over an empty plot before attacking; when the boss falls, **one lone flowerpot rolls to your porch and sprouts a tiny daisy**.
-3. **The Windowsill Reveal** — Waking up in the real bedroom to see the **exact flower you saved inside the dream** glowing beside your bed makes players smile and replay instantly.
+1. **"Try Again." → Alive on the Windowsill** — Opening with a faded photo & dry dead pot makes waking up to a blooming Sunflower genuinely heartwarming (zero dialogue needed!).
+2. **"It Was Empty… I Built This!"** — Starting with bare dirt and personally turning it green before zombies arrive makes you *actually care* about protecting your house.
+3. **Touchable `Flicker` & Funny Zombies** — `Flicker` lands gently on your outstretched fingertip during breathers; one zombie tilts its watering can over dry soil before lunging; after the boss falls, **one lone flowerpot rolls to your porch steps and sprouts a smiling white daisy**.
+4. **The Morning Firefly Cliffhanger** — As golden sunlight fills your bedroom, a single tiny golden firefly drifts outside the window toward the moonlit greenhouse (`Night 2` tease!).
