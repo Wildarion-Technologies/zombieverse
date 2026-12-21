@@ -1,54 +1,67 @@
-# Arena Layout, Diegetic UI & VR Comfort
+# Arena Dimensions, Diegetic VR UI & Comfort Spec
 
-> **Principle:** In standalone VR, the world *is* the interface. Keep the player's view uncluttered, readable at a glance, and comfortable for long sessions.
+> **Status:** Detailed Draft v2 — exact spatial measurements tuned for **standing or seated Meta Quest 360° VR**.
 
 ---
 
-## 1. 360° Courtyard Sanctuary Layout (`MVP`)
+## 1. Courtyard Sanctuary Measurements (`MVP`)
+
+*All distances measured from Player Center `(0, 0, 0)`.*
 
 ```text
-                    [ NORTH: Archway Gate ]
-                              |
-              (Stone Wall)   (O)   (Lantern)
-                        \           /
-   [ WEST:         (O)   \  Inner  /   (O)         EAST: ]
-   [ Orchard ] ----       [ Player ]       ---- [ Greenhouse ]
-   [ Fence   ]     (O)   /  Center \   (O)      [ Wall       ]
-                        /   Ring    \
-              (Lantern)      (O)   (Heartbloom Tree)
-                              |
-                    [ SOUTH: Old Fountain Gate ]
-
-   Legend:  (O) = Plantable Soil Plots (6–8 rings around the player)
+                       [ NORTH: Archway Gate ]  (14m)
+                                 |
+          [Lantern N-W]     (Plot 1)     [Lantern N-E]
+                 (Plot 6)     \   /     (Plot 2)
+  [ WEST: ]                     o                     [ EAST: ]
+  [Orchard] (14m)          [ Player ]            (14m) [Greenhouse]
+  [ Fence ]                    / \                    [ Wall ]
+                 (Plot 5)   (Plot 4)   (Plot 3)
+          [Lantern S-W]    [Heartbloom]  [Lantern S-E]
+                                 |
+                     [ SOUTH: Old Fountain ]  (14m)
 ```
 
-### Spatial Zones
-| Zone | Distance / Purpose | Gameplay Role |
-|---|---|---|
-| **Center Sanctuary Ring** | Player standing/teleport comfort area | Safe home base; minimal artificial locomotion needed |
-| **Inner Soil Ring (6–8 Plots)** | Comfortable arm's reach / short gentle seed-toss | Easy planting & quick side-by-side hybrid fusion |
-| **Mid-Ring Landmarks** | Low stone walls, arches, named glowing lanterns | Sightlines, environmental storytelling, Sneaker cover (`LATER`) |
-| **4 Cardinal Gates** | North, East, South, West | Clear 360° spawning lanes; each gate flashes purple when opening |
+| Zone | Radius from Center | Real-World Feel in VR | Gameplay Purpose |
+|---|---|---|---|
+| **Playable Sanctuary Circle** | `0m → 1.2m` | Small safe step circle (works in tiny bedrooms & seated!) | Comfortable dodging of boss shockwaves without artificial walking |
+| **Inner Soil Ring (6 Plots)** | `1.8m → 2.6m` | Easy arm's reach / short cozy toss (`~0.8m` arc) | Effortless physical planting & clear side-by-side fusion pairs |
+| **Mid-Ring Landmarks & Props** | `5.5m → 7.5m` | Stone walls (`0.9m` tall), glowing lanterns (`2.4m` tall), garden arches | Visual sightlines, orientation landmarks, Sneaker cover (`LATER`) |
+| **Heartbloom Tree** | `7.0m` (SE edge) | Tall comforting landmark (~`9m` tall canopy arching overhead) | World health indicator + prevents feeling lost when spinning 360° |
+| **4 Cardinal Spawn Gates** | `13.5m → 15.0m` | ~10 seconds walk time for Normal Zombie, ~4.5s for Runner | Gives fair reaction time once spatial audio + lantern trigger |
+| **Outer Backdrop / Horizon** | `25m → 45m` | Stylized forest silhouettes, purple crystal ridge in distance | Rich world scale at near-zero GPU cost |
+
+### Fusion Adjacency Pairs (6-Plot Ring)
+- `Plot 1 ↔ Plot 2` (NE), `Plot 3 ↔ Plot 4` (SE/S), `Plot 5 ↔ Plot 6` (W/NW) — every player immediately spots **two natural pairs** around them without rotating awkwardly.
 
 ---
 
-## 2. Diegetic VR HUD (Zero Floating Spreadsheet Panels)
+## 2. Diegetic VR HUD Specification
 
-| Information | Where It Lives in VR | Visual Design |
-|---|---|---|
-| **Player Health** | Non-dominant wrist vine bracelet + subtle edge vignette on hit | Green leaves fade/curl as HP drops; gentle red-purple pulse on hit |
-| **Energy (Planting Resource)** | Glowing orange orb counter floating on Seed Pouch / left belt | Shows crisp icon + bold number only when glanced at |
-| **Blaster Ammo / Charge** | Built-in crystal bar on the back of the **Seed Blaster** | Deep green/orange bars drain & recharge smoothly |
-| **Threat Direction (360°)** | Color-coded perimeter lanterns + directional spatial audio | Orange = calm, flickering purple = incoming wave on that lane |
-| **Plant Health & Fusion Ready** | Subtle petal droop/glow directly on the plant + faint bridge spark | No ugly floating health bars everywhere |
-| **Main Menu & End Summary** | Floating **Heartbloom Score Totem** + shootable seed-pods | Shoot `START` / `ENDLESS` / `GARDEN LAB` right in-world |
+*Rule: No floating flat health bars glued to the player's face (causes eye strain & breaks VR immersion).*
+
+| HUD Element | Anchor Location | Visual State Mapping | Readability Target |
+|---|---|---|---|
+| **Player Health** | Left wrist **Vine Bracelet** (5 glowing leaf segments) + subtle peripheral hit vignette | `5–4` green → `3–2` amber → `1` blinking orange/red | Glanceable in `< 0.3s` |
+| **Energy Counter** | Floating softly above **Left Belt Seed Pouch** (`40°` downward glance) | Glowing orange orb icon + crisp bold `Sans` integer | Always stays sharp at `0.6m` |
+| **Seed Blaster Charge** | Embedded **5-bar Crystal Gauge** on top-rear of weapon barrel | Bright orange-green when full → dims rapidly when cooling | Zero UI clutter; right along aim line |
+| **360° Threat Lanterns** | 4 named gate lanterns (`N/E/S/W`) + tall subtle light pillar beam | Warm steady orange = clear · Flickering **electric purple** = active spawn | Seen effortlessly in peripheral vision |
+| **Plant Status** | Directly on plant mesh | Healthy = bright upright · Low HP = gentle droop + purple flicker · Fusion Ready = humming blue-purple arc between pair | Instant world-level feedback |
+| **Adaptation Indicator** | Above mutated zombie + brief soft horn | Glowing **purple crystal halo** on shoulders | Tells players *"They adapted!"* |
+| **Score / End Totem** | Carved floating **Heartbloom Stone Totem** (`2.8m` ahead after Wave 5) | Score, Hybrids Created, Adaptation Grade (`B/A/S`), Unlock Card, `ENDLESS` / `GARDEN LAB` shootable pods | Shareable Victory Screenshot frame! |
 
 ---
 
-## 3. VR Comfort & Motion Sickness Rules
+## 3. VR Comfort, Motion & Accessibility Checklist
 
-- **Primary play style:** Standing **or** seated 360° (include snap-turn option for seated Quest players!).
-- **Avoid forced camera movement:** Never pull, shake, or rotate the player's head automatically.
-- **Readable visual cues:** High contrast between Deep Green arena, Orange energy/UI, and Electric Purple threats.
-- **Safe ground cues:** Soft glowing soil rings for valid planting spots; subtle orange ground arcs for boss slams.
-- **Target performance:** Rock-solid native Quest frame rate *(72/90 Hz target depending on final Quest hardware)* — prioritize stylized low-poly geometry, baked lighting where possible, and object pooling.
+- **Default Mode:** Roomscale / Standing 360° **OR** Seated 360° (auto-height calibration on first frame).
+- **Turn Options:** Snap Turn `30°` / `45°` (default `45°` on Right stick) · Optional Smooth Turn for VR veterans.
+- **No Forced Camera:** Never shake, pan, or rotate the player's camera programmatically.
+- **Edge Hit Vignette:** Soft, brief translucent peripheral pulse (`0.2s` max) — never flashes rapidly (photosensitivity safe).
+- **Colorblind-Friendly Differentiation:** Pair every color cue with a **distinct shape**:
+  - Healthy / Economy (`Orange`) → Round orb / smooth petals
+  - Frost (`Cyan`) → Sharp geometric crystal
+  - Electric (`Purple-Blue`) → Jagged crackling line
+  - Rotfall Threat (`Electric Purple`) → Spiky shards / pulsing rift ring
+- **Pause Anytime:** Left `Y` button opens a soft floating pause card with `RESUME`, `RECENTER`, `SNAP ANGLE`, `HANDEDNESS`, `MASTER / SFX VOLUME`.
+- **Audio Clarity:** Full 3D HRTF spatializer enabled on all zombie footsteps, groans, twigs, and gate rifts — essential for fair 360° play even without turning constantly.

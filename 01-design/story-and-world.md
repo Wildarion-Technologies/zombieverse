@@ -1,63 +1,103 @@
 # Story & World Bible
 
-> **Status:** Draft v1 — ready for you to edit tone, names, or lore.  
-> **Tagline:** *The Garden That Fights Back*
+> **Status:** Detailed Draft v2 — ready to review, trim, or customize.  
+> **Tagline:** *The Garden That Fights Back*  
+> **Narrative Rule:** Tell 90% of the story through **environment, light, plant behavior, and sound** — zero long cutscenes or text walls in VR.
 
 ---
 
-## 1. One-Sentence Premise
+## 1. High-Concept Premise
 
-After a mysterious purple spore meteor called **The Rotfall** turns the world into dead gray soil, you are the **Last Plant Guardian** defending **The Core Garden** — using VR weapons, living plants, and fused hybrid species against zombies that learn how you fight.
+When a violet-glowing spore meteor called **The Rotfall** shattered the sky above the valley, every plant, fence, and body caught in its fallout began mutating into a relentless, hive-adaptive horde. One hidden sanctuary survived: **The Core Garden**, protected by the pulsing amber roots of the **Heartbloom Tree**.
 
----
-
-## 2. Tone & Feel
-
-- **Style:** Colorful, stylized 3D fantasy-action (*playful comic tension*, not grim photorealistic horror).
-- **Emotion:** Urgent but empowering — surprising 360° scares mixed with joyful *"WHOA, look what my plants just fused into!"* moments.
-- **VR Fantasy:** You physically plant seeds with your hands, swipe energy orbs, spin around to fight threats behind you, and watch the garden come alive around your feet.
+You awaken inside the sanctuary as the **Last Plant Guardian**. With a bio-mechanical **Seed Blaster** in one hand and a living **Seed Pouch** on your belt, you don't just survive waves — you cultivate a living ecosystem that fights, evolves, and adapts alongside you as the Rotfall horde learns every trick you rely on.
 
 ---
 
-## 3. World Lore (Keep It Simple & Visual)
+## 2. World Timeline (Backstory)
 
-| Element | Role in Story |
-|---|---|
-| **The Rotfall** | An ancient purple spore meteor that crashed into the city, corrupting organic matter into evolving garden zombies. |
-| **The Core Garden** | The last living sanctuary untouched by full corruption — acts as your base and evolving battlefield. |
-| **The Heartbloom Tree** | The glowing central tree powering the sanctuary. If its petals fade, the garden falls. |
-| **Plant Guardian (You)** | The silent first-person defender wearing a **Bio-Glove / Seed Pouch** (left) and wielding the **Seed Blaster** (right). |
-| **The Rot-Horde** | Evolving zombies mutated by purple spores. Each wave adapts slightly to how you defend. |
-
-*(Everything above can be told visually through lighting, plants, and sound — zero long text walls or boring cutscenes.)*
+| Era | Event | Visual Echo Seen in the Arena |
+|---|---|---|
+| **Before the Fall** | The valley was a terraced botanical sanctuary tended by the **Rootkeepers**. | Carved stone garden arches, brass watering pipes, tiled courtyard mosaic, warm lanterns. |
+| **Day 0 — The Rotfall** | A fractured electric-purple meteor impacted the outer crater, unleashing **Mycelial Spores**. | Purple crystal scars glowing in distant background cliffs; fallen broken greenhouse glass. |
+| **The Withering** | Spores animated dead timber, soil, and forgotten caretakers into the **Rot-Horde**. | Twisted purple vines creeping over outer stone gates; moss-covered zombie silhouettes. |
+| **The Awakening (Now)** | Only **The Heartbloom Tree** resists full corruption, generating pure orange **Solar Sap**. You rise at its center ring. | Warm amber canopy overhead contrasting sharply against creeping purple fog outside the walls. |
 
 ---
 
-## 4. Dynamic World States (Color Storytelling)
+## 3. Tone & Emotional Pillars
 
-The garden visually changes depending on how well the player is holding the line:
-
-| World State | Sky & Lighting | Flora & Ground | Audio Mood |
-|---|---|---|---|
-| **Thriving** *(Start / Post-Boss)* | Warm sunlight, golden pollen particles | Deep-green healthy grass, bright orange blossoms, swaying vines | Calm breeze, gentle chimes, distant birdsong |
-| **Contested** *(Mid-Waves)* | Amber twilight, stronger shadows | Purple veins creeping from outer gates, lanterns flickering | Wind picks up, low distant creaks, sharper plant zaps |
-| **Critical** *(Low Health / Boss)* | Electric-purple dusk, tighter outer fog | Heartbloom pulses urgent orange, cracked outer bark glowing purple | Low tectonic rumble, rhythmic heartbeat pulse near damaged plants |
+- **Playful Comic-Fantasy Tension** — Colorful, tactile, readable, *exciting rather than depressing*. Think animated adventure movie meets high-energy VR survival.
+- **3 Emotional Beats Every Run:**
+  1. **Wonder** — Sunlight, sprouting plants, floating golden orbs, watching two plants twist together and fuse.
+  2. **Oh-No Panic!** — A twig snapping directly behind your ear, a purple rift cracking open at a blind gate, a 3×-tall stump boss smashing the hedge.
+  3. **Triumph** — Clearing a wave with a smart hybrid chain, watching purple corruption bloom back into bright flowers in real time.
 
 ---
 
-## 5. Story Mode Campaign Arc (4 Chapters)
+## 4. Cast, Factions & Key Props
 
-| Chapter | Arena Name | Scope | Story Beat | New Threat | Boss |
+### The Protagonist — *The Last Plant Guardian*
+- Silent first-person VR hero (no voice required — keeps player immersion high and localization simple).
+- **Right Hand (Dominant):** Wields the **Seed Blaster** — stylized carved-wood & glowing-amber energy sidearm with a diegetic crystal charge bar.
+- **Left Hand (Off-Hand):** Wears the **Bio-Glove** with a soft **Vine Health Bracelet** around the wrist; grabs seeds from the belt pouch, swipes floating energy orbs, and triggers plant fusions.
+- **Belt (Waist Anchor):** Living leather-and-leaf **Seed Pouch** holding glowing seed pods for quick physical grabbing.
+
+### Optional Guide Character (`[TBD]` — confirm in `decisions.md`)
+- **Sprout / Flicker:** A tiny floating golden firefly-bud companion (size of a tennis ball) that zips toward the next teaching object during Waves 1–2:
+  - Circles the empty soil ring when it wants you to plant your first Sunflower.
+  - Bobs toward the North Archway right before the first zombie enters.
+  - Draws a glowing arc between **Ice Flower** and **Electric Vine** when fusion becomes ready.
+  - Retreats to hover near the Heartbloom Tree during full combat so it never blocks your aim.
+
+### The Antagonist Force — *The Rotfall Horde*
+- Not mindless generic zombies — they are **ecosystem parasites** connected by a faint purple spore pulse.
+- Every fallen zombie breaks down into **glowing compost dust** that visibly feeds nearby soil rings.
+- When you repeat the same tactic too often, the hive sends **mutated variants** glowing with electric-purple shoulder crystals (signaling adaptation visually).
+
+### The Heartbloom Tree *(Core Sanctuary Landmark)*
+- Towering stylized tree anchoring the South-East edge of the Courtyard Sanctuary behind/near the player.
+- **Visual Health Bar of the World:**
+  - Healthy → Golden canopy, drifting pollen, warm humming chord.
+  - Damaged/Pressured → Lower petals dim, faint purple veins climb the lower bark, low resonant drone.
+  - Critical → Rapid orange heartbeat pulse at the trunk core.
+
+---
+
+## 5. Dynamic World States (Exact Visual Shifts)
+
+| World State | Trigger Condition | Sky / Sun | Fog | Ground & Flora | Lanterns | Audio Layer |
+|---|---|---|---|---|---|---|
+| **Thriving** | Start of run, after Wave 5 victory, or high garden health | Bright warm teal-gold morning sky | Light golden haze at 35m | Deep green grass, swaying bright buds, floating amber pollen | Warm orange steady glow | Soft breeze, gentle chimes, distant birdsong |
+| **Contested** | Waves 2–3, or ≥2 plants damaged | Late amber dusk with faint violet horizon bands | Thicker slate-purple at 22m | Thin electric-purple veins creep inward from gates; hedges rustle | Slight flicker; active gate flashes purple | Faster wind, wooden creaks, distant low pulse |
+| **Critical** | Wave 4–5, Boss active, or Heartbloom < 35% | Deep electric-purple twilight with bright orange rim light | Tight violet mist at 15m | Cracked soil glows faint purple; surviving plants glow intensely to stand out | Perimeter lanterns shift purple; warning pulses | Deep tectonic rumble, subtle heartbeat pulse near damaged plots |
+| **Dawn Bloom** | Boss defeated | Rapid sunrise sweep from purple → gold | Clears to crystal-clear warm haze | Dead vines explode into blooming flowers across 360° arena | Golden celebratory flare | Uplifting harmonic swell + sparkling wind chimes |
+
+---
+
+## 6. Full 4-Chapter Story Mode Arc
+
+| Chapter | Title & Arena | Scope | Beginning | Escalation / Twist | Boss Climax & Ending |
 |---|---|---|---|---|---|
-| **Ch. 1 — First Bloom** | The Courtyard Sanctuary | **MVP** | Defend the Heartbloom through your first night and discover plant fusion. | Normal, Runner, Plant Destroyer + first adaptive shift | **The Root-Crusher** |
-| **Ch. 2 — Quiet Shadows** | The Conservatory Ruins | `LATER` | Corruption spreads through the broken glasshouse; cover becomes crucial. | **Sneaker** zombies hiding behind pillars/planters | **Hollow Vine-Stalker** |
-| **Ch. 3 — Storm Over the Soil** | The Terraced Ravine | `LATER` | The Rot-Horde evolves to actively counter your favorite plants and gun habits. | Heavy **Adaptive** packs across elevated lanes | **Spore Conductor** |
-| **Ch. 4 — Heart of the Rotfall** | The Crater Garden | `LATER` | Confront the source crater itself to purify the sanctuary once and for all. | Full evolving ecosystem assault | **The Overgrowth Monarch** |
+| **Ch. 1** | **First Bloom** — *The Courtyard Sanctuary* | **MVP** | You wake beside the Heartbloom Tree, plant your first Sunflower, and push back a lone scout. | At Wave 3, you discover plant fusion; at Wave 4, **Adaptive Zombies** arrive sporting glowing purple spores countering your favorite lane. | **The Root-Crusher** smashes through the far hedge. Defeating it triggers **Dawn Bloom**, revealing a faint purple signal beam beyond the greenhouse wall. |
+| **Ch. 2** | **Quiet Shadows** — *The Conservatory Ruins* | `LATER` | You step into a shattered glasshouse overgrown with tall planters and iron arches. | **Sneaker** zombies hide behind broken glass walls and planters, forcing head-peeking and corner checks. Unlock **Fire Bloom** & **Solar Flame**. | **Hollow Vine-Stalker** stalks between pillars and ambushes from shadows; lighting lanterns exposes it. Ending uncovers the terraced valley beyond. |
+| **Ch. 3** | **Storm Over the Soil** — *The Terraced Ravine* | `LATER` | High winds whip across multi-level stone terraces fed by rain channels. | Heavy **Adaptive** packs aggressively shield against your top weapon and rush your top hybrid. Unlock **Shield Root**, **Healing Mushroom** & **Regeneration Barrier**. | **Spore Conductor** supercharges rain puddles with electric-purple arcs; players combine barriers + ranged fire + fusion chains to sever its coils. |
+| **Ch. 4** | **Heart of the Rotfall** — *The Crater Garden* | `LATER` | Inside the glowing impact crater where the purple meteor still pulses at the core. | Full evolving ecosystem assault using every zombie type & environmental shift simultaneously. | **The Overgrowth Monarch** (3-phase finale). Purifying it turns the crater into a radiant living forest, opening **Endless Garden** mastery. |
 
 ---
 
-## 6. Open Story Questions to Edit Later
+## 7. Environmental Storytelling Props (Zero Text Needed)
 
-- [ ] Keep **The Rotfall** / **Heartbloom Tree** names, or invent alternatives?
-- [ ] Should the game have a **friendly mascot/guide** (e.g., a tiny floating Firefly Spirit or talking mini-Sunflower) for zero-text onboarding?
-- [ ] Should tone lean slightly **funnier/lighter** or slightly **more epic/intense**?
+- **Chalk/Carved Symbol Pedestal** near the North Gate showing simple carved icons: `Seed → Plant`, `Plant + Plant → Lightning`.
+- **Broken Wheelbarrow & Brass Watering Can** overturned near the West Orchard Fence (suggests the former caretakers fled in a hurry).
+- **Cracked Glasshouse Panes** glistening purple on the East side (foreshadows Chapter 2).
+- **Old Stone Fountain Basin** on the South side filled with pulsing violet puddles instead of water.
+- **Tactile Soil Rings** with glowing rune borders that naturally guide the player's eyes to every plantable spot.
+
+---
+
+## 8. Open Story Tweaks to Confirm Later
+
+- [ ] Final names: keep `The Rotfall`, `Heartbloom Tree`, `Core Garden`, `Seed Blaster`?
+- [ ] Include the tiny floating firefly guide (**Sprout/Flicker**) or go purely silent with environmental glows?
+- [ ] Tone slider: `Lighter & Funnier` / `Balanced Adventure` *(current default)* / `Darker & Tense`?

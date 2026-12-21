@@ -1,62 +1,127 @@
-# Plants, Hybrids, Zombies & Boss Cards
+# Detailed Production Cards — Plants, Hybrids, Zombies & Bosses
 
-> **One-Card Format:** Keep every entry short and easy to compare. Numeric stats are starting placeholders to tune during playtesting.
+> **Status:** Draft v2. Numeric values are **starting tuning baselines** for `ScriptableObjects` inside Unity 6.  
+> **Poly / Quest Guidance:** Stylized silhouettes with crisp vertex/gradient textures keep draw calls low for smooth Quest standalone performance.
 
 ---
 
 ## 1. Base Plant Roster (6 Species)
 
-| Plant | Silhouette & Color | Core Ability | Role | Status |
-|---|---|---|---|---|
-| **Sunflower** | Tall glowing orange petals, warm smiling core | Generates floating orange **Energy** orbs periodically | Economy | **MVP** |
-| **Ice Flower** | Translucent cyan-blue crystal petals, frost mist | Shoots chilling pulse that **slows zombies** | Crowd Control | **MVP** |
-| **Electric Vine** | Deep-green twisting tendrils with electric-purple sparks | **Chains electric damage** between nearby zombies | Multi-target DPS | **MVP** |
-| **Fire Bloom** | Bold orange-red flame bud with ember ring | Shoots **fireballs** with small splash damage | Heavy DPS | `LATER` *(or swap in for MVP)* |
-| **Shield Root** | Thick gnarled roots forming curved bark wall | Creates **protective barrier** blocking damage/rushers | Tank / Defense | `LATER` |
-| **Healing Mushroom** | Soft emerald-green cap with floating gentle spores | Periodically **restores player health** inside aura | Support / Sustain | `LATER` |
+### 1.1 Sunflower — `MVP` *(Economy)*
+| Field | Spec |
+|---|---|
+| **Visual Silhouette** | Tall curved green stem, warm round face, layered bright **orange-gold** petals, subtle sway |
+| **Energy Cost / Grow Time** | `25` energy · `2.0s` sprout animation |
+| **HP / Targetable?** | `60` HP · Yes (priority target for Plant Destroyers) |
+| **Core Ability** | Spits **1 Energy Orb (`+15`)** every `8s` (bounces gently within 1m so player sees & swipes it) |
+| **VFX & Audio** | Warm pollen puff + cheerful soft harp chime when orb pops |
+| **Quest Budget** | ~600–900 tris · 1 stylized material |
+| **Hybrid Pairs** | `Fire Bloom` → **Solar Flame** · *(Optional MVP backup: `Electric Vine` → **Storm Bloom**)* |
+
+### 1.2 Ice Flower — `MVP` *(Crowd Control)*
+| Field | Spec |
+|---|---|
+| **Visual Silhouette** | Geometric **cyan-blue crystal petals**, frosty core hovering slightly inside, drifting chill particles |
+| **Energy Cost / Grow Time** | `35` energy · `2.0s` sprout |
+| **HP** | `75` HP |
+| **Core Ability** | Fires frost shard every `1.8s` within `10m` — `10` dmg + **40% slow for `3s`** |
+| **VFX & Audio** | Glossy blue ice rim coats hit zombie · crisp crystalline *tink-shimmer* |
+| **Quest Budget** | ~700–1,000 tris · 1 stylized mat + soft additive frost puff |
+| **Hybrid Pairs** | `Electric Vine` → **Frozen Lightning** |
+
+### 1.3 Electric Vine — `MVP` *(Chain DPS)*
+| Field | Spec |
+|---|---|
+| **Visual Silhouette** | Coiled deep-green thorny stems wrapped with glowing **electric-purple** nodes & bobbing bulb tip |
+| **Energy Cost / Grow Time** | `45` energy · `2.2s` sprout |
+| **HP** | `80` HP |
+| **Core Ability** | Fires zap every `1.6s` within `9m` — `18` dmg to primary + **chains to 2 nearby zombies** (`12`, `8` dmg) |
+| **VFX & Audio** | Snappy jagged line-renderer bolt (pooled!) · punchy electric *zzzt* |
+| **Quest Budget** | ~800–1,100 tris · 1 mat |
+| **Hybrid Pairs** | `Ice Flower` → **Frozen Lightning** · *(Optional MVP backup: `Sunflower` → **Storm Bloom**)* |
+
+### 1.4 Fire Bloom — `LATER` *(or swap in for MVP)* *(Heavy Burst DPS)*
+| Field | Spec |
+|---|---|
+| **Visual Silhouette** | Bold tulip-like dark stem holding a floating **bright orange-red flame bud** |
+| **Energy Cost / Grow Time** | `50` energy · `2.5s` sprout |
+| **HP** | `75` HP |
+| **Core Ability** | Lobs fireball every `2.4s` within `12m` — `35` direct + `15` splash (`2.5m` radius) |
+| **VFX & Audio** | Trailing ember arc + warm fiery pop *fwoosh* |
+| **Hybrid Pairs** | `Sunflower` → **Solar Flame** |
+
+### 1.5 Shield Root — `LATER` *(Physical Barrier Tank)*
+| Field | Spec |
+|---|---|
+| **Visual Silhouette** | Wide curved wall of interlocked gnarled roots laced with glowing green bark veins |
+| **Energy Cost / Grow Time** | `40` energy · `2.5s` sprout |
+| **HP** | `240` HP *(high durability wall)* |
+| **Core Ability** | Blocks melee zombies & Runners physically in its lane, forcing them to chew through |
+| **VFX & Audio** | Bark chips fly on hit + deep woody *thud* |
+| **Hybrid Pairs** | `Healing Mushroom` → **Regeneration Barrier** |
+
+### 1.6 Healing Mushroom — `LATER` *(Sustain Support)*
+| Field | Spec |
+|---|---|
+| **Visual Silhouette** | Plump glowing **emerald-green cap** with soft pulsing spots releasing rising gentle spores |
+| **Energy Cost / Grow Time** | `45` energy · `2.2s` sprout |
+| **HP** | `70` HP |
+| **Core Ability** | Emits gentle aura pulse every `5s`: restores **`+8` player HP** and **`+10` HP** to adjacent plants |
+| **VFX & Audio** | Rising soft green sparkles + warm breathy flute chime |
+| **Hybrid Pairs** | `Shield Root` → **Regeneration Barrier** |
 
 ---
 
-## 2. Hybrid Plant Recipes (Predefined First)
+## 2. Hybrid Plant Recipes (Fused Species)
 
-| Hybrid Name | Recipe | Combined Ability | Visual Effect | Status |
-|---|---|---|---|---|
-| **Frozen Lightning** | `Ice Flower` + `Electric Vine` | Chains **icy electric arcs** that slow AND damage clusters | Sparkling cyan-purple jagged bolts + frost shatter | **MVP** |
-| **Solar Flame** | `Fire Bloom` + `Sunflower` | Fires **superheated solar orbs** + bonus energy bursts on kill | Bright gold-orange flare + rising ember vortex | `MVP?` *(confirm in `decisions.md`)* |
-| **Regeneration Barrier** | `Shield Root` + `Healing Mushroom` | Durable **living shield wall** that slowly heals itself & nearby player | Deep-green bark interlaced with glowing healing veins | `LATER` |
-
-> **Design Note:** To make 2 hybrids work cleanly inside MVP with only 3 base plants, we can either (a) include `Fire Bloom` as a 4th base plant, **or** (b) add a second recipe using the 3 MVP plants (e.g., `Sunflower` + `Electric Vine` = **Storm Bloom**, which pops energy orbs whenever it zaps!). Decide in [decisions.md](../05-tracking/decisions.md).
+| Hybrid Name | Recipe | Fusion Cost | Combined Ability | Visual Upgrade | Audio Signature | Scope |
+|---|---|---|---|---|---|---|
+| **Frozen Lightning** | `Ice Flower` + `Electric Vine` | `30` energy *(spark pinch)* | Every `1.5s`, fires jagged **icy-electric arc**: `28` dmg, **chains up to 4 zombies**, applies **50% slow + brittle (`+20%` blaster dmg)** for `3s`! | Taller intertwined crystal-vine spiral flashing cyan + electric purple | Glass-crack + crisp thunder snap | **MVP** |
+| **Solar Flame** | `Fire Bloom` + `Sunflower` | `35` energy | Every `2.2s`, launches blazing **solar orb** (`45` splash dmg) + enemies killed by it burst **bonus `+10` Energy**! | Radiant golden sun-crown petals orbiting floating fireball | Deep warm flare + bright coin shimmer | `MVP?` / `LATER` |
+| **Regeneration Barrier** | `Shield Root` + `Healing Mushroom` | `35` energy | `300` HP living wall that **self-heals `+15` HP/s** and restores **`+6` player HP** every `4s`! | Massive moss-emerald arch glowing with soft soothing pulse veins | Low mossy hum + gentle bell pulse | `LATER` |
+| **Storm Bloom** *(Optional 3-plant MVP backup)* | `Sunflower` + `Electric Vine` | `25` energy | Every `1.8s`, zaps 2 enemies (`16` dmg) and **drops `+10` Energy Orb every 3rd kill**! | Golden glowing sunflower ringed by tiny arcing purple petals | Upbeat zap + sparkly chime | *Optional MVP* |
 
 ---
 
 ## 3. Zombie Archetypes (6 Types)
 
-| Zombie | Silhouette & Color | Movement & Behavior | Threat Focus | Counterplay | Status |
-|---|---|---|---|---|---|
-| **Normal Zombie** | Stylized mossy garden ghoul, faint purple eyes | Steady walk straight toward player | Baseline pressure | Standard shots; farm energy/compost | **MVP** |
-| **Runner** | Lean hunched silhouette, glowing orange/purple veins | Sprints rapidly along lane | Surprise & time pressure | Spatial audio check + Ice Flower slow | **MVP** |
-| **Plant Destroyer** | Broad bark-clawed brute with purple spore back | Ignores player initially; smashes nearest plants | Breaks defense & economy | Priority target before plants drop | **MVP** |
-| **Sneaker** | Low dark-green hooded silhouette | Uses planters/walls as cover before lunging close | Ambush tension | Watch flanking lanterns & movement | `LATER` |
-| **Adaptive Zombie** | Standard body with **glowing electric-purple mutation spikes** | Picks counter-behavior from `ZombieAdaptationManager` | Punishes spam | Vary lanes, weapons & hybrids | **MVP** *(modifier)* |
-| **Boss Zombie** | Giant multi-phase landmark creature | Unique telegraphed arena attacks | Climax / set-piece | Combine shooting + dodging + hybrids | **MVP** *(Root-Crusher)* |
+| Archetype | Height / Scale | HP | Speed | Target Priority | Behavior & Key Telegraph | Reward | Scope |
+|---|---|---|---|---|---|---|---|
+| **Normal Zombie** | `1.7m` | `60` | `1.4 m/s` | Player → nearby plant if blocked | Steady mossy shambler with swaying arms and glowing purple eyes | `+8` Energy · `100` Score | **MVP** |
+| **Runner** | `1.6m` | `40` | `3.2 m/s` | Player | Low hunched sprinter; sharp gravel crunch + raspy pant behind you | `+12` Energy · `150` Score | **MVP** |
+| **Plant Destroyer** | `2.0m` | `130` | `1.2 m/s` | **Defensive Plants first!** | Wide bark-clawed brute with purple spore hump; raises claws with 0.6s windup before smashing | `+18` Energy · `250` Score | **MVP** |
+| **Sneaker** | `1.5m` | `55` | `2.2 m/s` | Flanks behind player | Ducks behind mid-ring planters/walls; eyes glint briefly before dashing between cover | `+16` Energy · `220` Score | `LATER` |
+| **Adaptive Modifier** | *Overlay* | `+20%` | `+10%` | Selected by AI counters | Adds **glowing electric-purple shoulder crystals** (and optional wooden cap for anti-headshot counter) | `+5` bonus Energy | **MVP** *(mod)* |
+| **Boss Zombie** | `4.5–5.5m` | *See Sec. 4* | Variable | Multi-phase scripted | Giant landmark encounter with clear telegraphed weak points | Massive burst + Unlock | **MVP** *(Root-Crusher)* |
 
 ---
 
-## 4. Boss Card — The Root-Crusher (`MVP` / Ch. 1)
+## 4. Detailed Boss State Machine — **The Root-Crusher** (`MVP` / Ch. 1)
 
-- **Visual:** Towering twisted oak-stump body draped in purple Rotfall spores, glowing orange weak-point cracks inside chest/shoulders.
-- **Scale:** ~2.5–3× player height for dramatic VR presence.
-- **Phase 1 (100% → 50% HP):**
-  - Slow advancing steps + telegraphed ground slam (warning ring on soil).
-  - Summons 2–3 Normal Zombies to test player awareness.
-  - Chest cracks open after slam → shoot glowing orange core for critical damage.
-- **Phase 2 (50% → 0% HP):**
-  - Eyes glow bright electric purple; faster charge.
-  - Roars purple spore wave down one lane, temporarily weakening un-upgraded plants there.
-  - Player wins by combining **weak-point shooting + hybrid slow/chain + lane rotation**.
-- **Defeat Payoff:** Bursts into golden pollen; triggers *Thriving* Dawn Bloom across the whole arena.
+- **Silhouette:** Towering `4.8m` corrupted oak-stump golem draped in electric-purple spore fungus; massive mossy slam fists; armored chest plates shielding a blazing **orange Heart-Core weak point**.
+- **Baseline Total HP:** `900` HP *(scales easily for future Endless tiers)*.
+- **Damage Multiplier:** Bark armor = `0.5×` · Glowing orange chest core = **`2.0×` Critical**.
 
-### Future Boss Slots (`LATER`)
-- **Ch. 2:** Hollow Vine-Stalker *(TBD)*
-- **Ch. 3:** Spore Conductor *(TBD)*
-- **Ch. 4:** The Overgrowth Monarch *(TBD)*
+### Phase 1 (`900 → 450 HP` · 100%–50%)
+| State | Duration | Behavior | Telegraph | Player Counterplay |
+|---|---|---|---|---|
+| **Entrace Smash** | `4.0s` | Splinters through North hedge with leaf burst, roars | Lanterns flip purple + ground rumble | Track position, prepare first shots |
+| **Heavy Stomp Walk** | `4–6s` | Advances slowly down courtyard (`0.8 m/s`) | Slow bass footsteps | Keep distance; let **Frozen Lightning** slow legs |
+| **Ground Slam** | `2.2s` | Raises both fists high → slams down sending short shockwave | **Bright orange ground arc** lights up `1.2s` before impact | Step/sidestep clear; bark chest plates swing **open** for `3.0s`! |
+| **Exposed Core Window** | `3.0s` | kneels slightly breathing hard, orange core glows bright | Hissing steam + warm glow + open pose | **DUMP blaster shots into orange core** for `2.0×` crits! |
+| **Summon Call** | Once at `675 HP` | Slams chest, spawns 2 Normal Zombies from `E`/`W` | Side gates flash briefly | Quick 360° check to stay safe |
+
+### Phase Transition (`450 HP` · 50%)
+- Roars upward (`2.5s` brief stagger), eyes flare bright **electric purple**, spore crystals erupt along shoulders.
+
+### Phase 2 (`450 → 0 HP` · 50%–0%)
+| State | Behavior | Telegraph | Player Counterplay |
+|---|---|---|---|
+| **Spore Lane Roar** | Fires visible violet spore cone across 1 plant lane, temporarily slowing affected plants by 50% for `6s` | Chest glows purple `1.5s` before roar | Shoot open mouth/core to interrupt OR rely on second healthy lane |
+| **Faster Slam Combo** | Quicker stride (`1.3 m/s`) + slightly wider shockwave arc | Stronger orange arc + higher bass slam | Sidestep + keep hybrid slow/zap ticking + punish `3.0s` open chest |
+| **Defeat Sequence (`0 HP`)** | Freezes `0.4s` → cracks radiate golden light → explodes into golden pollen triggering **Dawn Bloom** across all 360° | Triumphant audio swell | Watch the garden heal in real time! |
+
+### Later Boss Concepts (`LATER`)
+- **Ch. 2 — Hollow Vine-Stalker:** Agile spider-vine ambush boss hiding behind glasshouse pillars; player lights lanterns to reveal weak spots.
+- **Ch. 3 — Spore Conductor:** Towering storm-rod brute channeling electric-purple arcs across rain terraces; destroy floating spore coils while behind **Regeneration Barriers**.
+- **Ch. 4 — The Overgrowth Monarch:** 3-phase crater titan combining summons, terrain spore zones, and full multi-hybrid synergy checks.
