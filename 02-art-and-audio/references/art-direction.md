@@ -4,11 +4,13 @@ Drop moodboard images, concept sketches, color swatches, and generated storyboar
 
 ---
 
-## 1. Visual Style Pillars
+## 1. Visual Style Pillars & Originality Rule *(Zero Look-Alikes!)*
 
-- **Colorful Stylized 3D Fantasy** — Hand-painted / clean-gradient look with exaggerated readable shapes.
+- **100% Original IP Rule:** **NO cartoon smiling faces on plants, NO brown-coat/flowerpot/conehead zombies, NO straight rectangular PvZ grass grid.** Every silhouette must be unmistakably unique to this game!
+- **Internal Reference Only:** Generated concept/lineup images guide our Blender modeling and color mood only — **every shipped 3D model, texture, SFX, logo & screenshot must be originally authored.**
+- **Signature Visual Aesthetic:** Storybook bioluminescent 3D fantasy (*hanging glass-petal botanical lanterns + cracked ceramic-mask Blight-Husks + twin-prong Bloom-Caster + semi-circular sunken moon-garden*).
 - **Avoid:** Photorealistic grime, muddy brown-on-brown lighting, noisy 4K micro-textures, heavy real-time shadows.
-- **Silhouette First Rule:** Every plant, hybrid, zombie, and boss must be recognizable **purely by silhouette** from 12+ meters away in twilight lighting.
+- **Silhouette First Rule:** Every plant, hybrid, husk, and boss must be recognizable **purely by silhouette** from 12+ meters away in twilight lighting.
 
 ---
 

@@ -1,7 +1,24 @@
-# Detailed Production Cards — Plants, Hybrids, Zombies & Bosses
+# Detailed Production Cards — Original Botanical Lanterns, Blight-Husks & Bosses
 
-> **Status:** Draft v2. Numeric values are **starting tuning baselines** for `ScriptableObjects` inside Unity 6.  
-> **Poly / Quest Guidance:** Stylized silhouettes with crisp vertex/gradient textures keep draw calls low for smooth Quest standalone performance.
+> **Originality Rule (v5):** **ZERO cartoon smiling flower faces, ZERO brown-coat/flowerpot zombies!** Every creature and plant below has a 100% original silhouette built for this game.  
+> Numeric values are **starting tuning baselines** for `ScriptableObjects` inside Unity 6.
+
+---
+
+## 0. Original IP Name Map *(Old Placeholder → Unique ZOMBIEVERSE Name)*
+
+| Role | Original Unique Name | Silhouette Identity |
+|---|---|---|
+| Economy Plant | **Sun-Lantern Pod** *(formerly Sunflower)* | Curved copper-bark arch holding a glowing amber glass-petal lotus lantern |
+| Frost Plant | **Frost-Bell Orchid** *(formerly Ice Flower)* | Three drooping porcelain-teal origami bell blossoms hovering over frost mist |
+| Electric Plant | **Coil-Fern Tesla** *(formerly Electric Vine)* | Twin spiraling bronze-emerald fiddlehead ferns around a violet plasma seed |
+| Hybrid #1 | **Rime-Arc Spire** *(formerly Frozen Lightning)* | Twisting porcelain frost-bell tower wrapped in crackling copper fern coils |
+| Hybrid #2 | **Solar-Coil Lantern** *(formerly Storm Bloom)* | Double-ringed amber lotus orb spinning inside a violet plasma fern cage |
+| Basic Enemy | **Moss-Husk Drifter** *(formerly Normal Zombie)* | Tall lean woven-root spirit wearing a cracked ivory ceramic owl-leaf mask |
+| Fast Enemy | **Thorn-Skitter** *(formerly Runner)* | Low crouched four-legged bramble/twig runner with amber slit eyes |
+| Adaptive Enemy | **Mirror-Prism Husk** *(formerly Adaptive Zombie)* | Driftwood stalker carrying floating translucent shards reflecting your spam color |
+| Plant Breaker | **Cairn-Breaker** *(formerly Plant Destroyer)* | Wide stacked river-stone garden-wall golem bound in purple roots |
+| Hero Weapon | **Bloom-Caster** *(formerly Seed Blaster)* | Curved walnut-and-brass twin-prong caster with a hovering spinning amber seed-core |
 
 ---
 

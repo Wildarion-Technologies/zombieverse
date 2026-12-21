@@ -72,7 +72,9 @@ Full rules & exit criteria: [01-design/gameplay-and-mvp.md](01-design/gameplay-a
 
 ---
 
-## Concept Art & Visual Direction
+> **Originality Note (v5):** All shipped 3D models, textures, audio, and screenshots must be **100% original** (*Living Botanical Lanterns*, ceramic-mask *Blight-Husks*, twin-prong *Bloom-Caster*, curved sunken moon-garden — **zero PvZ look-alikes**). Earlier lineup sheets `08`/`09`/`10` and `02`/`03`/`05`/`06` are marked for regeneration using [original-art-prompts.md](02-art-and-audio/references/original-art-prompts.md) (image quota paused).
+
+## Concept Art & Visual Direction *(Mood References — Internal Only)*
 
 | Scene 0 · Cozy Bedroom Hub | Scene 1 · Empty Garden → Grow & Bloom |
 |---|---|

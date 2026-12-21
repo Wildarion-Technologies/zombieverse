@@ -39,7 +39,7 @@ This file gives AI assistants full context on the **ZOMBIEVERSE** project, its d
 - Keep **MVP first**: Build one great 10-minute VR experience before building 20 levels.
 - Keep **core gameplay offline-first**: Local saves initially; no mandatory cloud backend, cloud AI, or internet connection for core play.
 - Keep **adaptive AI lightweight and local**: Track simple gameplay telemetry (most-used weapon, attack direction, preferred plants, accuracy, repeated tactics) to adjust enemy behaviors — do **not** require cloud LLMs or paid AI APIs.
-- Keep **asset licensing clean**: Track the source and commercial license of every 3D model, texture, animation, and audio clip in a license log before shipping.
+- Keep **asset licensing & originality clean**: **ZERO look-alike IP** (no PvZ smiling cartoon sunflowers, no brown-coat/flowerpot zombies, no rectangular grid yard). Every shipped 3D model, texture, animation, and audio clip must be original work (or clean non-branded CC0/commercial packs) logged in `02-art-and-audio/license-log.md`. Concept images in `02-art-and-audio/references/` are **internal reference only** — never shipped raw inside the game or store page.
 - Do **not** invent unspecified user preferences (e.g., final headset model, exact pricing, final story endings, trademarked names). Flag open decisions clearly.
 
 ---
