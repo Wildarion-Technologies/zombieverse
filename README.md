@@ -6,12 +6,14 @@
 
 Original first-person VR **Action · Survival · Strategy · Ecosystem Simulation** built for **Meta Quest standalone** using **Unity 6 & C#**.
 
-![Phase](https://img.shields.io/badge/Phase-1%20Ready%20%E2%80%94%20Unity%206%20Setup-2E8B57?style=flat-square)
+![Phase](https://img.shields.io/badge/Stage-Plan%20%26%20Architecture%20(v0.8.0--plan)-8A2BE2?style=flat-square)
 ![Target](https://img.shields.io/badge/Target-Meta%20Quest%202%20(72%20Hz)-F28C28?style=flat-square)
 ![Engine](https://img.shields.io/badge/Engine-Unity%206%20%7C%20C%23%20%7C%20OpenXR-1F6F3D?style=flat-square)
-![Goal](https://img.shields.io/badge/Release-Free%20Community%20Game-8A2BE2?style=flat-square)
+![Goal](https://img.shields.io/badge/Release-Free%20Community%20Game-2E8B57?style=flat-square)
 
-[Story & World](01-design/story-and-world.md) · [Storyboard](01-design/storyboard.md) · [Gameplay & MVP](01-design/gameplay-and-mvp.md) · [Plants & Zombies](01-design/plants-zombies.md) · [Roadmap](05-tracking/roadmap.md) · [Decisions](05-tracking/decisions.md)
+[Story & World](01-design/story-and-world.md) · [Storyboard](01-design/storyboard.md) · [Gameplay & MVP](01-design/gameplay-and-mvp.md) · [Original IP](01-design/plants-zombies.md) · [Releases & Rollback](CHANGELOG.md) · [Pitch Plan](05-tracking/releases-and-pitch-plan.md)
+
+> **PLANNING & ARCHITECTURE SNAPSHOT ONLY (`v0.8.0-plan`):** This repository currently contains the complete pre-production blueprint, story, visual prompt bible, and Unity 6 architecture — **not playable game code yet**. Development & production happen next. Browse or roll back to any earlier version on [GitHub Releases](https://github.com/kaushalboii/zombieverse/releases).
 
 </div>
 
