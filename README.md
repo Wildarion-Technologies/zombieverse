@@ -72,7 +72,7 @@ Full rules & exit criteria: [01-design/gameplay-and-mvp.md](01-design/gameplay-a
 
 ---
 
-> **Originality Note (v5):** All shipped 3D models, textures, audio, and screenshots must be **100% original** (*Living Botanical Lanterns*, ceramic-mask *Blight-Husks*, twin-prong *Bloom-Caster*, curved sunken moon-garden — **zero PvZ look-alikes**). Earlier lineup sheets `08`/`09`/`10` and `02`/`03`/`05`/`06` are marked for regeneration using [original-art-prompts.md](02-art-and-audio/references/original-art-prompts.md) (image quota paused).
+> **Originality Note (v5):** All shipped 3D models, textures, audio, and screenshots must be **100% original** (*Living Botanical Lanterns*, ceramic-mask *Blight-Husks*, twin-prong *Bloom-Caster*, curved sunken moon-garden — **zero PvZ look-alikes**). `05-empty-garden-bloom.jpg` is the **master style anchor**; the complete unified `00` → `10` prompt bible is ready in [original-art-prompts.md](02-art-and-audio/references/original-art-prompts.md) (awaiting image quota reset to render the remaining 10 sheets).
 
 ## Concept Art & Visual Direction *(Mood References — Internal Only)*
 
