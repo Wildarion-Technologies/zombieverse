@@ -13,5 +13,7 @@
 
 | Asset Name | Category | Source / Author | URL | License Type | Attribution Required? | Commercial OK? | Used In | Date Added |
 |---|---|---|---|---|---|---|---|---|
-| *Example: Stylized Garden Fence* | 3D Model | *TBD* | *TBD* | *Standard Unity EULA* | No | Yes | Courtyard Arena | *YYYY-MM-DD* |
-| | | | | | | | | |
+| `01-courtyard-sanctuary.jpg` | Concept Art | AI-generated (internal reference) | Local repo | Project reference | No | Reference only (replace with final 3D assets) | Pre-production / Storyboard | 2026-12-21 |
+| `02-frozen-lightning-fusion.jpg` | Concept Art | AI-generated (internal reference) | Local repo | Project reference | No | Reference only | Pre-production / Storyboard | 2026-12-21 |
+| `03-adaptive-flank.jpg` | Concept Art | AI-generated (internal reference) | Local repo | Project reference | No | Reference only | Pre-production / Storyboard | 2026-12-21 |
+| `04-root-crusher-boss.jpg` | Concept Art | AI-generated (internal reference) | Local repo | Project reference | No | Reference only | Pre-production / Storyboard | 2026-12-21 |

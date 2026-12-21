@@ -5,6 +5,16 @@
 
 ---
 
+## Visual Storyboard Key Frames
+
+| Beat 1–2 · Courtyard Sanctuary | Beat 5 · Frozen Lightning Fusion |
+|---|---|
+| ![Courtyard Sanctuary](../02-art-and-audio/references/01-courtyard-sanctuary.jpg) | ![Frozen Lightning Fusion](../02-art-and-audio/references/02-frozen-lightning-fusion.jpg) |
+| **Beat 6 · Adaptive Flank** | **Beat 8 · The Root-Crusher Boss** |
+| ![Adaptive Flank](../02-art-and-audio/references/03-adaptive-flank.jpg) | ![The Root-Crusher Boss](../02-art-and-audio/references/04-root-crusher-boss.jpg) |
+
+---
+
 ## Beat-by-Beat Storyboard Table
 
 ### Beat 1 — Diegetic Title Arrival (`0:00–0:30`)

@@ -23,10 +23,10 @@
 
 ## 17 Production Milestones
 
-- [ ] 1. Finalize game concept and original mechanics
+- [x] 1. Finalize game concept and original mechanics *(drafts locked — tweak anytime)*
 - [ ] 2. Research competitors and name availability
-- [ ] 3. Confirm headset and development computer
-- [ ] 4. Set up Unity 6 project (`03-game/`)
+- [x] 3. Confirm headset and development computer *(Quest 2 + Windows PC + Mac mini)*
+- [ ] 4. Set up Unity 6 project (`03-game/` on Windows PC — see `UNITY-SETUP-CHECKLIST.md`)
 - [ ] 5. Configure OpenXR and Meta Quest
 - [ ] 6. Build VR player and controller tracking
 - [ ] 7. Create first shooting prototype

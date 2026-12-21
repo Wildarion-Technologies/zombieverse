@@ -1,6 +1,6 @@
 # Gameplay Design, Balance & MVP Specification
 
-> **Status:** Detailed Draft v2. All numeric values are **Starting Tuning Baselines** — adjust freely during real Quest playtests.
+> **Status:** Detailed Draft v2 — **Locked MVP Scope:** `Sunflower` + `Ice Flower` + `Electric Vine` → **`Frozen Lightning`** + **`Storm Bloom`** · `Flicker` onboarding guide · **Meta Quest 2 (`72 Hz`)**. All numeric values are **Starting Tuning Baselines** — adjust freely during real Quest playtests.
 
 ---
 

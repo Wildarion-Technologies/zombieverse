@@ -25,15 +25,15 @@ This file gives AI assistants full context on the **ZOMBIEVERSE** project, its d
 
 ## 2. Current Phase & Workflow Rules
 
-**Current Phase:** `Phase 0 — Pre-Production & Design`
+**Current Phase:** `Phase 0 Locked → Ready for Phase 1 (Unity 6 Setup & Greybox Prototype)`
 
-> **CRITICAL RULE FOR AI AGENTS:** Do **NOT** jump straight into generating Unity C# scripts, scaffolding scenes, or building full systems until the user explicitly approves the **story, storyboard, visual direction, and MVP design specs** in `docs/`.
+> **CRITICAL WORKFLOW RULE FOR AI AGENTS:** Follow the locked design docs in `01-design/` and decisions in `05-tracking/decisions.md`. Do **not** invent extra chapters, cloud backends, or paid assets during MVP — keep every milestone laser-focused on the 10-minute playable **Quest 2** slice.
 >
-> Always follow this order:
-> 1. **Design & Story** → Finalize `01-design/` (lore, storyboard, MVP rules, plants/zombies, arena/HUD).
-> 2. **MVP Lock** → Freeze the 10-minute playable slice in `01-design/gameplay-and-mvp.md`.
-> 3. **Production Setup** → Fill out `05-tracking/decisions.md` (headset, dev machine, team, budget, Meta eligibility).
-> 4. **Build in Milestones** → Create and build the Unity 6 project inside `03-game/` following Section 8 & Section 9.
+> Order of execution:
+> 1. **Phase 0 (Done / Locked Drafts):** `01-design/` + `05-tracking/decisions.md` + concept panels in `02-art-and-audio/references/`.
+> 2. **Phase 1 (Next):** Initialize Unity 6 inside `03-game/` on **Windows PC** using `03-game/UNITY-SETUP-CHECKLIST.md`.
+> 3. **Phase 2–3:** Build VR rig → Seed Blaster → 360° zombies → physical plants → `Frozen Lightning` & `Storm Bloom` hybrids → Adaptive AI → `The Root-Crusher` boss.
+> 4. **Phase 4:** Optimize for locked `72 Hz` on Quest 2 → SideQuest & itch.io free community demo/release.
 
 ### General Agent Guidelines
 - Keep **MVP first**: Build one great 10-minute VR experience before building 20 levels.
@@ -44,18 +44,20 @@ This file gives AI assistants full context on the **ZOMBIEVERSE** project, its d
 
 ---
 
-## 3. Open Production Setup Decisions (TBD — Confirm with User)
+## 3. Confirmed Production Setup *(Locked 2026-12-21)*
 
-| Decision | Options | Status |
-|---|---|---|
-| Target Headset | Meta Quest 2 / Quest 3 / Quest 3S / Quest Pro / Not purchased yet | TBD |
-| Development Computer | Mac mini (Apple Silicon) / Mac mini (Intel) / Windows PC / Other | TBD |
-| Team Structure | Solo + AI / Small team / Hiring contractors | TBD |
-| Budget Tier | Lowest possible (free tools first) / Small budget (assets + publishing) / Professional investment | TBD |
-| Primary Goal | Commercial revenue & downloads / Free community game / Build a VR studio | TBD |
-| Meta Horizon Eligibility | Earlier dashboard flagged regional availability issue — resolve org verification & eligibility early before relying on official store launch | **Action Required** |
+| Decision | Confirmed Choice |
+|---|---|
+| Target Headset | **Meta Quest 2** (`72 Hz` standalone baseline) |
+| Development Computers | **Windows PC (good GPU & storage)** primary Unity 6 / Quest Link + **Mac mini** (docs, Blender, marketing) |
+| Team Structure | **Solo + AI Developer** |
+| Budget Tier | **Free tools first (`$0` start)** — Unity Personal, Blender, Mixamo, Audacity, CC0/free assets |
+| Primary Goal (Now) | **Free community game** (build players, feedback & Discord first; optional monetization later) |
+| MVP Plants & Hybrids | **Option A:** `Sunflower` + `Ice Flower` + `Electric Vine` → **`Frozen Lightning`** + **`Storm Bloom`** |
+| Guide Mascot & Tone | **`Flicker`** (tiny golden firefly-bud for Waves 1–2) · **Balanced Adventure** tone |
+| Meta Horizon Eligibility | Earlier dashboard flagged regional availability issue — verify early; **SideQuest + itch.io** are primary immediate launchpads |
 
-*Note: Meta requires developer organization verification before publishing to the Meta Horizon Store.*
+*Note: Full decision history lives in `05-tracking/decisions.md`. Meta requires developer organization verification before publishing to the Meta Horizon Store.*
 
 ---
 

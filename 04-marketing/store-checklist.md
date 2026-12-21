@@ -1,13 +1,13 @@
 # Distribution, Store & Monetization Checklist
 
-## Target Platforms (In Order)
+## Target Platforms (Updated for Free Community Launch First)
 
 | Priority | Platform | Purpose | Key Action |
 |---|---|---|---|
-| **1** | **Meta Horizon Store** | Primary Quest commercial storefront | **Action Required:** Resolve developer org verification & earlier regional availability issue early! |
-| **2** | **SideQuest** | Early testing, community discovery, sideloaded builds | Good launchpad while validating gameplay & growing testers |
-| **3** | **Steam (PC VR)** | Later PC VR port + wishlists | Build wishlists early once PC VR build is planned |
-| **4** | **itch.io** | Demos, experimental builds, quick feedback | Share early prototypes & devlogs |
+| **1** | **SideQuest** | Fastest free community launch, early testers & sideloaded Quest 2 builds | Primary launchpad while building players & feedback |
+| **2** | **itch.io** | Free community demos, devlogs, patch notes & early player reviews | Zero barrier to publish downloadable `.apk` builds |
+| **3** | **Meta Horizon Store** | Official Quest storefront *(free listing first; paid/DLC optional later)* | **Action Required:** Resolve org verification & earlier regional availability issue early |
+| **4** | **Steam (PC VR)** | Later PC VR port + wishlists *(easy from your Windows PC!)* | Plan once Quest 2 MVP is proven & loved |
 
 Official links:
 - [Meta Quest Quick Start](https://developers.meta.com/vr/essentials/quick-start/)
@@ -39,11 +39,12 @@ Official links:
 
 ---
 
-## Monetization Plan (Subject to Final Decision)
+## Monetization Strategy (Free Community First — Optional Later)
 
-- **Model:** Free Demo → Paid Full Game *(no aggressive ads, no pay-to-win)*.
-- **Post-Launch Options:** Cosmetic skins/VFX, expansion packs (new gardens/zombies/bosses), seasonal challenges.
-- **Illustrative Gross Revenue Reference** *(before fees, taxes, refunds — not a forecast)* at `$9.99`:
+- **Current Release (v1.0 MVP & Early Community Build):** **100% FREE** to maximize downloads, honest feedback, reviews, and Discord growth.
+- **No aggressive ads, no pay-to-win, no fake downloads/reviews.**
+- **Optional Future Path (Only Once Loved by Players):** Free demo + paid full expansion/version *(illustrative example: `$9.99`)*, cosmetic blaster/plant skins, or new chapter packs.
+- **Illustrative Gross Revenue Reference** *(if a paid version is ever launched later — before fees, taxes, refunds; not a forecast)* at `$9.99`:
   - 1,000 purchases → `$9,990`
   - 5,000 purchases → `$49,950`
   - 10,000 purchases → `$99,900`

@@ -43,8 +43,8 @@ You awaken inside the sanctuary as the **Last Plant Guardian**. With a bio-mecha
 - **Left Hand (Off-Hand):** Wears the **Bio-Glove** with a soft **Vine Health Bracelet** around the wrist; grabs seeds from the belt pouch, swipes floating energy orbs, and triggers plant fusions.
 - **Belt (Waist Anchor):** Living leather-and-leaf **Seed Pouch** holding glowing seed pods for quick physical grabbing.
 
-### Optional Guide Character (`[TBD]` — confirm in `decisions.md`)
-- **Sprout / Flicker:** A tiny floating golden firefly-bud companion (size of a tennis ball) that zips toward the next teaching object during Waves 1–2:
+### Guide Character — **`Flicker`** *(Locked MVP Default)*
+- A tiny floating golden firefly-bud companion (size of a tennis ball) that gently guides first-time players during Waves 1–2 only:
   - Circles the empty soil ring when it wants you to plant your first Sunflower.
   - Bobs toward the North Archway right before the first zombie enters.
   - Draws a glowing arc between **Ice Flower** and **Electric Vine** when fusion becomes ready.
@@ -96,8 +96,8 @@ You awaken inside the sanctuary as the **Last Plant Guardian**. With a bio-mecha
 
 ---
 
-## 8. Open Story Tweaks to Confirm Later
+## 8. Story Status *(Locked Balanced Adventure Default — Easy to Edit Later)*
 
-- [ ] Final names: keep `The Rotfall`, `Heartbloom Tree`, `Core Garden`, `Seed Blaster`?
-- [ ] Include the tiny floating firefly guide (**Sprout/Flicker**) or go purely silent with environmental glows?
-- [ ] Tone slider: `Lighter & Funnier` / `Balanced Adventure` *(current default)* / `Darker & Tense`?
+- **Locked Working Names:** `The Rotfall`, `Heartbloom Tree`, `Core Garden`, `Seed Blaster`, `Flicker`
+- **Guide Companion:** `Flicker` enabled for Waves 1–2 onboarding (retreats to Heartbloom Tree during heavy combat)
+- **Tone:** **Balanced Adventure** *(colorful comic-fantasy tension — welcoming & clip-worthy)*

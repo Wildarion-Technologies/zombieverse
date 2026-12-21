@@ -16,7 +16,7 @@
 | **Core Ability** | Spits **1 Energy Orb (`+15`)** every `8s` (bounces gently within 1m so player sees & swipes it) |
 | **VFX & Audio** | Warm pollen puff + cheerful soft harp chime when orb pops |
 | **Quest Budget** | ~600–900 tris · 1 stylized material |
-| **Hybrid Pairs** | `Fire Bloom` → **Solar Flame** · *(Optional MVP backup: `Electric Vine` → **Storm Bloom**)* |
+| **Hybrid Pairs** | `Fire Bloom` → **Solar Flame** · `Electric Vine` → **Storm Bloom** (`MVP`) |
 
 ### 1.2 Ice Flower — `MVP` *(Crowd Control)*
 | Field | Spec |
@@ -38,7 +38,7 @@
 | **Core Ability** | Fires zap every `1.6s` within `9m` — `18` dmg to primary + **chains to 2 nearby zombies** (`12`, `8` dmg) |
 | **VFX & Audio** | Snappy jagged line-renderer bolt (pooled!) · punchy electric *zzzt* |
 | **Quest Budget** | ~800–1,100 tris · 1 mat |
-| **Hybrid Pairs** | `Ice Flower` → **Frozen Lightning** · *(Optional MVP backup: `Sunflower` → **Storm Bloom**)* |
+| **Hybrid Pairs** | `Ice Flower` → **Frozen Lightning** · `Sunflower` → **Storm Bloom** (`MVP`) |
 
 ### 1.4 Fire Bloom — `LATER` *(or swap in for MVP)* *(Heavy Burst DPS)*
 | Field | Spec |
@@ -77,9 +77,9 @@
 | Hybrid Name | Recipe | Fusion Cost | Combined Ability | Visual Upgrade | Audio Signature | Scope |
 |---|---|---|---|---|---|---|
 | **Frozen Lightning** | `Ice Flower` + `Electric Vine` | `30` energy *(spark pinch)* | Every `1.5s`, fires jagged **icy-electric arc**: `28` dmg, **chains up to 4 zombies**, applies **50% slow + brittle (`+20%` blaster dmg)** for `3s`! | Taller intertwined crystal-vine spiral flashing cyan + electric purple | Glass-crack + crisp thunder snap | **MVP** |
-| **Solar Flame** | `Fire Bloom` + `Sunflower` | `35` energy | Every `2.2s`, launches blazing **solar orb** (`45` splash dmg) + enemies killed by it burst **bonus `+10` Energy**! | Radiant golden sun-crown petals orbiting floating fireball | Deep warm flare + bright coin shimmer | `MVP?` / `LATER` |
-| **Regeneration Barrier** | `Shield Root` + `Healing Mushroom` | `35` energy | `300` HP living wall that **self-heals `+15` HP/s** and restores **`+6` player HP** every `4s`! | Massive moss-emerald arch glowing with soft soothing pulse veins | Low mossy hum + gentle bell pulse | `LATER` |
-| **Storm Bloom** *(Optional 3-plant MVP backup)* | `Sunflower` + `Electric Vine` | `25` energy | Every `1.8s`, zaps 2 enemies (`16` dmg) and **drops `+10` Energy Orb every 3rd kill**! | Golden glowing sunflower ringed by tiny arcing purple petals | Upbeat zap + sparkly chime | *Optional MVP* |
+| **Solar Flame** | `Fire Bloom` + `Sunflower` | `35` energy | Every `2.2s`, launches blazing **solar orb** (`45` splash dmg) + enemies killed by it burst **bonus `+10` Energy**! | Radiant golden sun-crown petals orbiting floating fireball | Deep warm flare + bright coin shimmer | `LATER` *(Ch. 2)* |
+| **Regeneration Barrier** | `Shield Root` + `Healing Mushroom` | `35` energy | `300` HP living wall that **self-heals `+15` HP/s** and restores **`+6` player HP** every `4s`! | Massive moss-emerald arch glowing with soft soothing pulse veins | Low mossy hum + gentle bell pulse | `LATER` *(Ch. 3)* |
+| **Storm Bloom** | `Sunflower` + `Electric Vine` | `25` energy | Every `1.8s`, zaps 2 enemies (`16` dmg) and **drops `+10` Energy Orb every 3rd kill**! | Golden glowing sunflower ringed by tiny arcing purple petals | Upbeat zap + sparkly chime | **MVP** |
 
 ---
 

@@ -6,10 +6,10 @@
 
 Original first-person VR **Action · Survival · Strategy · Ecosystem Simulation** built for **Meta Quest standalone** using **Unity 6 & C#**.
 
-![Phase](https://img.shields.io/badge/Phase-0%20%E2%80%94%20Pre--Production-8A2BE2?style=flat-square)
-![Engine](https://img.shields.io/badge/Engine-Unity%206%20%7C%20C%23-1F6F3D?style=flat-square)
-![Platform](https://img.shields.io/badge/Platform-Meta%20Quest%20(OpenXR)-F28C28?style=flat-square)
-![Mode](https://img.shields.io/badge/MVP-Offline--First%2010--Min%20Slice-2E8B57?style=flat-square)
+![Phase](https://img.shields.io/badge/Phase-1%20Ready%20%E2%80%94%20Unity%206%20Setup-2E8B57?style=flat-square)
+![Target](https://img.shields.io/badge/Target-Meta%20Quest%202%20(72%20Hz)-F28C28?style=flat-square)
+![Engine](https://img.shields.io/badge/Engine-Unity%206%20%7C%20C%23%20%7C%20OpenXR-1F6F3D?style=flat-square)
+![Goal](https://img.shields.io/badge/Release-Free%20Community%20Game-8A2BE2?style=flat-square)
 
 [Story & World](01-design/story-and-world.md) · [Storyboard](01-design/storyboard.md) · [Gameplay & MVP](01-design/gameplay-and-mvp.md) · [Plants & Zombies](01-design/plants-zombies.md) · [Roadmap](05-tracking/roadmap.md) · [Decisions](05-tracking/decisions.md)
 
@@ -28,8 +28,9 @@ Instead of a standard wave shooter, you fight with **physical VR weapons and a l
 - Outsmart **adaptive zombies** that learn from your repeated habits
 - Watch the entire garden **transform visually** based on your decisions
 
-> **Status:** Working title (`ZOMBIEVERSE` — trademark & store-name availability check pending).  
-> **Current Phase:** `Phase 0 — Pre-Production & Design` (design is being locked before creating the Unity 6 project in `03-game/`).
+> **Status:** Working title (`ZOMBIEVERSE` — trademark & store-name check pending).  
+> **Current Phase:** `Phase 0 Locked → Phase 1 Ready` — Setup locked for **Meta Quest 2 (`72 Hz`)**, **Windows PC (primary VR dev) + Mac mini**, **Solo + AI**, **Free Tools First**, **Free Community Game**.  
+> **Next Step:** Follow [03-game/UNITY-SETUP-CHECKLIST.md](03-game/UNITY-SETUP-CHECKLIST.md) on your Windows PC to initialize Unity 6!
 
 ---
 
@@ -64,7 +65,13 @@ Full rules & exit criteria: [01-design/gameplay-and-mvp.md](01-design/gameplay-a
 
 ---
 
-## Visual Direction
+## Concept Art & Visual Direction
+
+| Courtyard Sanctuary (Beats 1–2) | Frozen Lightning Fusion (Beat 5) |
+|---|---|
+| ![Courtyard Sanctuary](02-art-and-audio/references/01-courtyard-sanctuary.jpg) | ![Frozen Lightning Fusion](02-art-and-audio/references/02-frozen-lightning-fusion.jpg) |
+| **Adaptive Flank (Beat 6)** | **The Root-Crusher Boss (Beat 8)** |
+| ![Adaptive Flank](02-art-and-audio/references/03-adaptive-flank.jpg) | ![The Root-Crusher Boss](02-art-and-audio/references/04-root-crusher-boss.jpg) |
 
 | Color | Role in World |
 |---|---|
@@ -129,12 +136,12 @@ Track all **17 milestones** in [05-tracking/roadmap.md](05-tracking/roadmap.md).
 
 ---
 
-## Distribution Targets
+## Distribution Targets *(Free Community Release First)*
 
-1. **Meta Horizon Store** — Primary commercial Quest storefront *(developer org verification & regional eligibility check pending)*
-2. **SideQuest** — Early testing, community discovery & sideloaded builds
-3. **Steam (PC VR)** — Later PC VR release & wishlists
-4. **itch.io** — Demos, experimental builds & early feedback
+1. **SideQuest** — Primary immediate launchpad for free Quest 2 builds & community testers
+2. **itch.io** — Free community demos, devlogs, patch notes & reviews
+3. **Meta Horizon Store** — Official Quest storefront *(free listing once org verification & regional eligibility are resolved)*
+4. **Steam (PC VR)** — Later PC VR port & wishlists *(straightforward from your Windows PC)*
 
 See [04-marketing/store-checklist.md](04-marketing/store-checklist.md) for testing, VRC compliance, and monetization planning.
 
@@ -142,10 +149,10 @@ See [04-marketing/store-checklist.md](04-marketing/store-checklist.md) for testi
 
 ## How to Start Working on This Repo
 
-1. **Review & answer open choices** in [05-tracking/decisions.md](05-tracking/decisions.md) (`headset`, `computer`, `team`, `budget`, `goal`, `MVP plants`).
-2. **Review & refine the story** in [01-design/story-and-world.md](01-design/story-and-world.md) and [01-design/storyboard.md](01-design/storyboard.md).
-3. **Lock the MVP** in [01-design/gameplay-and-mvp.md](01-design/gameplay-and-mvp.md).
-4. **Initialize Unity 6** inside `03-game/` only after Steps 1–3 are confirmed.
+1. **Review the locked setup & storyboard** in [05-tracking/decisions.md](05-tracking/decisions.md) and [01-design/storyboard.md](01-design/storyboard.md).
+2. **Check title & Meta eligibility** ([brand-identity.md](04-marketing/brand-identity.md) & [store-checklist.md](04-marketing/store-checklist.md)).
+3. **Initialize Unity 6 on your Windows PC** inside `03-game/` using [03-game/UNITY-SETUP-CHECKLIST.md](03-game/UNITY-SETUP-CHECKLIST.md).
+4. **Sync between Mac mini & Windows PC** with `git pull` / `git push` (docs & Blender on Mac mini; VR builds & Quest Link tests on Windows).
 
 ### Working Rules
 - **One source of truth:** Put each fact in one file and link to it instead of duplicating text.
