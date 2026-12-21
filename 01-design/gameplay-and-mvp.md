@@ -8,12 +8,12 @@
 
 ```mermaid
 flowchart LR
-    A["Scan 360° Arena\n(Spatial audio + gate lanterns)"] --> B["Shoot & Reposition\n(Seed Blaster)"]
-    B --> C["Collect Energy\n(Sunflower orbs + compost drops)"]
-    C --> D["Plant & Fuse\n(Physical seeds → Hybrids)"]
-    D --> E["Wave Clears\n(Local Adaptive AI evaluates habits)"]
-    E --> F["Next Wave Mutates\n(Purple spore counter-spawns)"]
-    F --> A
+    A["Sleep in Bedroom\n(Main Menu)"] --> B["Day: Plant Empty Yard\n(Grow & Bloom)"]
+    B --> C["Dusk Shifts Purple\n(Draw Seed Blaster)"]
+    C --> D["Night: Guard House\n(Shoot + Plant + Fuse)"]
+    D --> E["Wave Clears\n(Local Adaptive AI)"]
+    E -->|Waves 1-4| D
+    E -->|Boss Defeated| F["Dawn Bloom → Wake Up\n(Flower Trophy · Exit)"]
 ```
 
 ---
@@ -38,7 +38,8 @@ flowchart LR
 | Rule | Baseline Value | Design Intent |
 |---|---|---|
 | **Starting Energy** | `60` | Enough to plant 1 **Sunflower** immediately + 1 starter defense quickly |
-| **Player Max HP** | `100` | ~4–5 direct zombie hits before fail (fair, readable tension) |
+| **Player Max HP** | `100` | ~4–5 direct zombie hits before Nightmare wake-up |
+| **House Door Max HP** | `100` | Classic **PvZ lose condition** — zombies hitting the porch door drain it! |
 | **Energy Orb (Sunflower)** | `+15` every `8s` | Rewards protecting economy plants |
 | **Energy Orb (Zombie Kill)** | `+8` Normal · `+12` Runner · `+18` Destroyer | Keeps action rewarding even if a Sunflower falls |
 | **Seed Blaster Damage** | `20` body · `40` headshot/weak-point | 2–3 shots for Normal, 1 crisp headshot for Runner pressure |
@@ -48,16 +49,18 @@ flowchart LR
 
 ---
 
-## 4. MVP Wave Pacing Table (Waves 1–5 · ~10 Minutes Total)
+## 4. MVP Session Pacing Table (Sleep → Day → Waves 1–5 → Wake Up · ~11 Minutes)
 
-| Wave | Target Duration | Gate Pattern | Spawns (Baseline) | Adaptation Active? | Teaching / Pacing Goal |
+| Phase / Wave | Target Duration | Gate Pattern | Spawns (Baseline) | Adaptation Active? | Teaching / Pacing Goal |
 |---|---|---|---|---|---|
-| **Wave 1** | `~60s` | `N` only → then `N + E` | 5 Normal | Off | Build confidence, shooting feel, 1st Sunflower + 1st defense |
-| **Wave 2** | `~75s` | `N + S` (behind!) + `E` | 6 Normal, 3 Runner | Light (logs data) | Deliver the **360° surprise moment** & spatial audio trust |
-| **Wave 3** | `~90s` | Clustered `N + E`, stray `W` | 7 Normal, 4 Runner, 2 Destroyer | Light (recommends Fusion) | Highlight **Frozen Lightning** hybrid fusion against dense cluster |
-| **Wave 4** | `~105s` | **Adaptive Flank** (biases opposite player's top facing lane!) | 6 Normal, 5 Runner, 4 Destroyer + **Adaptive Spore Modifiers** | **ACTIVE** | First unmistakable moment enemies counter repeated player habits |
-| **Breather** | `30s` | All gates closed → golden rain | `+45` bonus orbs drift down | Prepares Boss | Calm breath → purple lantern flip → rising rumble |
-| **Wave 5** | `~120–150s` | Far `N` smash + rotating `E/W/S` adds | **The Root-Crusher Boss** + small add waves (2–3 Normal) | Boss Phase 2 lane spore | Climactic synthesis of shooting + dodging + hybrids → **Dawn Bloom** |
+| **Bedroom + Day Phase** | `~90s` | Peaceful (0 zombies) | None — plant empty dirt! | Off | Sleep transition → grow & bloom your own garden first |
+| **Dusk Shift** | `~30s` | Far Gate opens | 0 (draw Blaster!) | Off | Genre flip from cozy garden → spooky night battle |
+| **Wave 1** | `~60s` | Center Gate only | 5 Normal | Off | Clear **PvZ lane** shooting & guard House Door |
+| **Wave 2** | `~75s` | Center + Left/Right | 6 Normal, 3 Runner | Light (logs data) | Side lanes & spatial audio; plant Ice Flower + Electric Vine |
+| **Wave 3** | `~90s` | Clustered Center + Right | 7 Normal, 4 Runner, 2 Destroyer | Light (recommends Fusion) | Trigger **Frozen Lightning** (or **Storm Bloom**) fusion wow-moment |
+| **Wave 4** | `~105s` | **Adaptive Flank** (biases opposite player's top lane!) | 6 Normal, 5 Runner, 4 Destroyer + **Adaptive Modifiers** | **ACTIVE** | First unmistakable moment the nightmare learns your tactics |
+| **Breather** | `30s` | All gates closed → golden rain | `+45` bonus orbs + pat `Flicker` | Prepares Boss | Catch breath → purple lantern flip → rising rumble |
+| **Wave 5 (Boss)** | `~120–150s` | Far Gate smash + side adds | **The Root-Crusher** + 2–3 Normal adds | Phase 2 lane spore | Guard house + smash orange core → **Dawn Bloom → Wake Up!** |
 
 ---
 
@@ -91,22 +94,22 @@ No cloud AI, no API costs, zero lag. Runs locally at the end of every wave using
 
 ---
 
-## 7. Fail State & Instant Retry
+## 7. Fail State ("Nightmare"), Proper Exit & Instant Retry
 
-- If **Player HP hits `0`**:
-  - Brief soft slow-mo fade to violet mist (0.8s — zero harsh spinning camera).
-  - Show compact diegetic totem with **Wave Reached**, **Top Habit the Zombies Exploited** *(e.g., "You relied on North Gate & Frozen Lightning!")*, and shootable **`RETRY WAVE`** or **`RESTART`** pods.
-  - Reload takes `< 2s` cleanly via pooled object reset.
+- If **Player HP hits `0` OR House Door HP hits `0`**:
+  - Soft slow fade to violet mist (`0.8s` — zero harsh camera shake).
+  - Wake up in the **Bedroom** (`"Nightmare — they reached the porch!"`) showing **Wave Reached** + **Top Habit Exploited** + clean wooden buttons: **`SLEEP AGAIN (Retry)`** · **`PEACEFUL GARDEN`** · **`EXIT GAME`**.
+- Exiting cleanly (`Application.Quit()`) works from both the **Bedroom Alarm Clock / `EXIT` sign** and the **Pause Menu (`Y`)**.
 
 ---
 
-## 8. Strict MVP Acceptance Tests (Exit Gate Before Chapter 2)
+## 8. Strict MVP Acceptance Tests (Exit Gate Before Night 2)
 
-- [ ] App boots directly into sunlit Courtyard Sanctuary in `< 5s` on Quest standalone.
-- [ ] Complete 5-wave run from `START` pod → **Root-Crusher** → **Dawn Bloom** with **0 crashes**.
-- [ ] Shoot hits register accurately across full `360°` range with clear haptic + visual + audio response.
-- [ ] Physical seed grabbing + planting + energy orb pickup works smoothly standing **and** seated.
-- [ ] At least **1 obvious hybrid fusion** triggers reliably and delights first-time testers.
-- [ ] At least **1 obvious adaptive flank** happens by Wave 4 and is noticed by testers.
-- [ ] Frame rate stays locked and comfortable with no thermal throttling during a 15-minute session.
-- [ ] 3 of 5 brand-new testers complete Wave 1 without verbal hints from the developer.
+- [ ] Launches cleanly into cozy **`Bedroom_Hub`** with working `PLAY`, `SETTINGS`, and `EXIT`.
+- [ ] Sleeping transitions smoothly into sunlit **empty garden**; planting visibly turns dirt green & blooms.
+- [ ] Dusk shifts smoothly to Night; **Seed Blaster** draws cleanly and shoots accurately across all lanes.
+- [ ] Zombies march toward **House Door**; both Player HP & House Door HP lose states wake you cleanly.
+- [ ] Complete **Bedroom → Day → Waves 1–5 → Root-Crusher → Dawn Bloom → Morning Bedroom (flower trophy on windowsill!)** with **0 crashes**.
+- [ ] At least **1 hybrid fusion** (`Frozen Lightning` or `Storm Bloom`) and **1 adaptive flank** shine clearly.
+- [ ] Locked **`72 Hz`** comfort on **Meta Quest 2** standing **and** seated.
+- [ ] 3 of 5 brand-new testers understand Bedroom → Plant → Guard House without verbal hints.

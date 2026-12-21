@@ -19,14 +19,21 @@ Original first-person VR **Action · Survival · Strategy · Ecosystem Simulatio
 
 ## About the Game
 
-After a mysterious purple spore meteor called **The Rotfall** turns the world into dead gray soil, you are the **Last Plant Guardian** defending **The Core Garden**.
+You go to sleep inside your **cozy bedroom** and wake up inside a vivid dream: standing on the front porch of a simple house facing an **empty dirt garden**.
 
-Instead of a standard wave shooter, you fight with **physical VR weapons and a living, evolving garden**:
-- Shoot zombies from every **360° direction** with your **Seed Blaster**
-- Physically **grab and plant seeds** with your hands
-- **Fuse two plant species** into powerful hybrid defenses
-- Outsmart **adaptive zombies** that learn from your repeated habits
-- Watch the entire garden **transform visually** based on your decisions
+First, you **plant seeds to make the yard grow and bloom**. Then dusk falls, the dream turns electric purple, and **first-person Plants vs. Zombies VR** begins:
+- **Guard your House Door** across clear garden lanes (with side/back flanks as the dream adapts!)
+- **Hunt zombies yourself** with your physical wooden-amber **Seed Blaster**
+- Physically **grab and plant seeds** & **fuse two species** into powerful hybrids (*Frozen Lightning* & *Storm Bloom*)
+- Defeat **The Root-Crusher boss** to trigger **Dawn Bloom** and wake up in morning light — *with a glowing flower waiting on your bedroom windowsill!*
+
+```mermaid
+flowchart LR
+    A["Sleep in Bedroom\n(Menu · Exit)"] --> B["Day: Empty Garden\n(Plant & Bloom)"]
+    B --> C["Dusk Shifts Purple\n(Draw Blaster)"]
+    C --> D["Night: Guard House\n(PvZ VR · Boss)"]
+    D --> E["Dawn Bloom!\n(Wake Up · Flower Trophy)"]
+```
 
 > **Status:** Working title (`ZOMBIEVERSE` — trademark & store-name check pending).  
 > **Current Phase:** `Phase 0 Locked → Phase 1 Ready` — Setup locked for **Meta Quest 2 (`72 Hz`)**, **Windows PC (primary VR dev) + Mac mini**, **Solo + AI**, **Free Tools First**, **Free Community Game**.  
@@ -67,10 +74,12 @@ Full rules & exit criteria: [01-design/gameplay-and-mvp.md](01-design/gameplay-a
 
 ## Concept Art & Visual Direction
 
-| Courtyard Sanctuary (Beats 1–2) | Frozen Lightning Fusion (Beat 5) |
+| Scene 0 · Cozy Bedroom Hub | Scene 1 · Empty Garden → Grow & Bloom |
 |---|---|
+| ![Bedroom Dream Hub](02-art-and-audio/references/00-bedroom-dream-hub.jpg) | ![Day Garden Bloom](02-art-and-audio/references/05-empty-garden-bloom.jpg) |
+| **Scene 2 · House Courtyard & Blaster** | **Scene 5 · Frozen Lightning Fusion** |
 | ![Courtyard Sanctuary](02-art-and-audio/references/01-courtyard-sanctuary.jpg) | ![Frozen Lightning Fusion](02-art-and-audio/references/02-frozen-lightning-fusion.jpg) |
-| **Adaptive Flank (Beat 6)** | **The Root-Crusher Boss (Beat 8)** |
+| **Scene 6 · Adaptive Flank** | **Scene 8 · The Root-Crusher Boss** |
 | ![Adaptive Flank](02-art-and-audio/references/03-adaptive-flank.jpg) | ![The Root-Crusher Boss](02-art-and-audio/references/04-root-crusher-boss.jpg) |
 
 | Color | Role in World |

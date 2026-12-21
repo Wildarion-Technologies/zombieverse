@@ -40,3 +40,4 @@
 | 2026-12-21 | **Design-first workflow** (`01-design/` locked before `03-game/`) | Keeps scope focused on a great 10-minute playable VR slice |
 | 2026-12-21 | Confirmed **Quest 2**, **Windows PC + Mac mini**, **Solo + AI**, **Free tools**, **Free community game** | Locked production setup; ready for Phase 1 Unity setup on Windows |
 | 2026-12-21 | Selected **Option A MVP plants** (`Frozen Lightning` + `Storm Bloom`), **`Flicker` guide**, **Balanced Adventure tone** | Leanest high-impact MVP for solo dev — swap anytime before Week 10 |
+| 2026-12-21 | **Narrative locked (v3):** Cozy **Bedroom Hub** → Sleep → **Empty House Garden (Day Bloom)** → **Night First-Person PvZ Defense** → **Wake Up w/ Windowsill Flower & Exit** | Simpler, instantly relatable in 3 seconds, stronger viral hook, and easier for solo Quest 2 dev! |

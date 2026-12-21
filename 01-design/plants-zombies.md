@@ -87,8 +87,8 @@
 
 | Archetype | Height / Scale | HP | Speed | Target Priority | Behavior & Key Telegraph | Reward | Scope |
 |---|---|---|---|---|---|---|---|
-| **Normal Zombie** | `1.7m` | `60` | `1.4 m/s` | Player → nearby plant if blocked | Steady mossy shambler with swaying arms and glowing purple eyes | `+8` Energy · `100` Score | **MVP** |
-| **Runner** | `1.6m` | `40` | `3.2 m/s` | Player | Low hunched sprinter; sharp gravel crunch + raspy pant behind you | `+12` Energy · `150` Score | **MVP** |
+| **Normal Zombie** | `1.7m` | `60` | `1.4 m/s` | **House Door** (or nearby Player) | Steady mossy shambler with flowerpots/watering cans (briefly tilts can humorously before lunging!) | `+8` Energy · `100` Score | **MVP** |
+| **Runner** | `1.6m` | `40` | `3.2 m/s` | **House Door** / Player | Low hunched sprinter; sharp gravel crunch + raspy pant | `+12` Energy · `150` Score | **MVP** |
 | **Plant Destroyer** | `2.0m` | `130` | `1.2 m/s` | **Defensive Plants first!** | Wide bark-clawed brute with purple spore hump; raises claws with 0.6s windup before smashing | `+18` Energy · `250` Score | **MVP** |
 | **Sneaker** | `1.5m` | `55` | `2.2 m/s` | Flanks behind player | Ducks behind mid-ring planters/walls; eyes glint briefly before dashing between cover | `+16` Energy · `220` Score | `LATER` |
 | **Adaptive Modifier** | *Overlay* | `+20%` | `+10%` | Selected by AI counters | Adds **glowing electric-purple shoulder crystals** (and optional wooden cap for anti-headshot counter) | `+5` bonus Energy | **MVP** *(mod)* |
@@ -119,7 +119,7 @@
 |---|---|---|---|
 | **Spore Lane Roar** | Fires visible violet spore cone across 1 plant lane, temporarily slowing affected plants by 50% for `6s` | Chest glows purple `1.5s` before roar | Shoot open mouth/core to interrupt OR rely on second healthy lane |
 | **Faster Slam Combo** | Quicker stride (`1.3 m/s`) + slightly wider shockwave arc | Stronger orange arc + higher bass slam | Sidestep + keep hybrid slow/zap ticking + punish `3.0s` open chest |
-| **Defeat Sequence (`0 HP`)** | Freezes `0.4s` → cracks radiate golden light → explodes into golden pollen triggering **Dawn Bloom** across all 360° | Triumphant audio swell | Watch the garden heal in real time! |
+| **Defeat Sequence (`0 HP`)** | Freezes `0.4s` → cracks radiate golden light → explodes into golden pollen triggering **Dawn Bloom** (one lone flowerpot rolls to your porch and sprouts a smiling daisy!) | Triumphant audio swell | Watch the yard bloom → wake up in your Bedroom! |
 
 ### Later Boss Concepts (`LATER`)
 - **Ch. 2 — Hollow Vine-Stalker:** Agile spider-vine ambush boss hiding behind glasshouse pillars; player lights lanterns to reveal weak spots.

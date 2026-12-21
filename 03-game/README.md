@@ -30,7 +30,7 @@
 │   ├── Data/ (ScriptableObjects: Plants, Hybrids, Zombies, Waves, Upgrades)
 │   ├── Materials/
 │   ├── Prefabs/ (Player, Weapons, Plants, Zombies, VFX, UI)
-│   ├── Scenes/ (MainMenu_Garden, Tutorial, GardenArena, BossArena)
+│   ├── Scenes/ (Bedroom_Hub, GardenArena)
 │   ├── Scripts/ (Core, Player, Weapons, Zombies, Plants, AI, Waves, Progression, UI)
 │   ├── UI/
 │   └── Settings/ (URP Quest Asset, OpenXR Settings, Input Actions)
@@ -68,5 +68,8 @@
 | `PlantFusionManager` | Checks adjacent pairs against `HybridRecipe[]`, shows bridge spark, runs fusion animation | `PlantGrowthController`, `GameEvents` |
 | `WaveDirector` | Drives Waves 1–5, 30s breather, triggers Boss Wave 5 & victory/fail transitions | `ZombieSpawner`, `GardenEvolutionManager` |
 | `BossController` | Root-Crusher Phase 1 & Phase 2 state machine, chest core exposure, lane spore roar | `WaveDirector`, `GardenEvolutionManager` |
-| `GardenEvolutionManager` | Smoothly interpolates sky, fog, lighting, Heartbloom glow, ground veins (`Thriving / Contested / Critical / Dawn Bloom`) | `GameEvents` |
+| `DreamTransitionController` | Eyelid blink fade between `Bedroom_Hub` ↔ `GardenArena`, Victory / Nightmare wake-up & `Application.Quit()` | `WaveDirector`, `SaveManager` |
+| `HouseDoorController` | Tracks House Door HP (`100` max), cracks/lantern warning states, triggers Nightmare fail on `0` | `ZombieAIController`, `DreamTransitionController` |
+| `WindowsillTrophyManager` | Unlocks & displays glowing Dream Flowers on the `Bedroom_Hub` windowsill after each win | `SaveManager` |
+| `GardenEvolutionManager` | Smoothly interpolates `Day → Dusk → Night → Dawn Bloom` (grass spread, sky, fog, porch lantern) | `GameEvents` |
 | `SaveManager` | Reads/writes local JSON (best score, wave record, discovered hybrids, upgrades, comfort prefs) | `VRPlayerController`, Score Totem |

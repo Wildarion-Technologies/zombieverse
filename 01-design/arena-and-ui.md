@@ -1,67 +1,70 @@
-# Arena Dimensions, Diegetic VR UI & Comfort Spec
+# Arena Layout, Bedroom Hub, Diegetic UI & VR Comfort
 
-> **Status:** Detailed Draft v2 — exact spatial measurements tuned for **standing or seated Meta Quest 360° VR**.
+> **Status:** Locked v3 (Dream Garden PvZ Edition) — sized for **standing or seated Meta Quest 2 (`72 Hz`)**.
 
 ---
 
-## 1. Courtyard Sanctuary Measurements (`MVP`)
+## 1. Scene 1: `Bedroom_Hub` *(Main Menu & Wake-Up Ending)*
 
-*All distances measured from Player Center `(0, 0, 0)`.*
+- Small cozy room (`4m × 4m`) — tiny draw calls, loads in `< 1s`!
+- **Bed + Glowing Pillow** (in front-left) → Tap/grab to **Sleep → Enter Dream**.
+- **Nightstand + Alarm Clock** (right of bed) → Tap to **Exit Game cleanly**.
+- **Wide Window** (straight ahead) → Shows **moonlit empty yard** before play; **sunny blooming yard** after victory!
+- **Windowsill Trophy Shelf** → Empty at first; unlocks glowing **Dream Flowers** each victory (*Night 1 = Sunflower*, *Night 2 = Ice/Ember Bud*, *Night 3 = Shield Root*).
+- Subtle clean wooden sign floating beside bed: `PLAY` · `SETTINGS` · `EXIT` *(so players can also click directly without guessing)*.
+
+---
+
+## 2. Scene 2: `GardenArena` — House Porch + Clear PvZ Lanes (`MVP`)
+
+*Player stands on the **front porch edge `(0, 0, 0)`** with the **Cozy House right behind them** — zero confusion about what you're defending!*
 
 ```text
-                       [ NORTH: Archway Gate ]  (14m)
-                                 |
-          [Lantern N-W]     (Plot 1)     [Lantern N-E]
-                 (Plot 6)     \   /     (Plot 2)
-  [ WEST: ]                     o                     [ EAST: ]
-  [Orchard] (14m)          [ Player ]            (14m) [Greenhouse]
-  [ Fence ]                    / \                    [ Wall ]
-                 (Plot 5)   (Plot 4)   (Plot 3)
-          [Lantern S-W]    [Heartbloom]  [Lantern S-E]
-                                 |
-                     [ SOUTH: Old Fountain ]  (14m)
+                       [ FAR GARDEN GATE (14m) ]
+                     (Wave 5: Root-Crusher Smash!)
+                |          |            |          |
+            [Left Fence]   |   Center   |     [Right Fence]
+            (W4 Flank)     |    Lane    |      (W4 Flank)
+                |          |            |          |
+              (Plot 5)   (Plot 3)    (Plot 4)   (Plot 6)   <-- Outer soil row
+                |          |            |          |
+                \        (Plot 1)    (Plot 2)      /       <-- Front reach row
+                 \         \          /           /
+                  ===== [ PLAYER / PORCH ] =====
+                       [ COZY HOUSE DOOR ]                 <-- Guard this!
+                       (Behind Player — 100 HP)
 ```
 
-| Zone | Radius from Center | Real-World Feel in VR | Gameplay Purpose |
+### Real-World VR Measurements
+| Zone | Distance from Player | Feel in VR | Purpose |
 |---|---|---|---|
-| **Playable Sanctuary Circle** | `0m → 1.2m` | Small safe step circle (works in tiny bedrooms & seated!) | Comfortable dodging of boss shockwaves without artificial walking |
-| **Inner Soil Ring (6 Plots)** | `1.8m → 2.6m` | Easy arm's reach / short cozy toss (`~0.8m` arc) | Effortless physical planting & clear side-by-side fusion pairs |
-| **Mid-Ring Landmarks & Props** | `5.5m → 7.5m` | Stone walls (`0.9m` tall), glowing lanterns (`2.4m` tall), garden arches | Visual sightlines, orientation landmarks, Sneaker cover (`LATER`) |
-| **Heartbloom Tree** | `7.0m` (SE edge) | Tall comforting landmark (~`9m` tall canopy arching overhead) | World health indicator + prevents feeling lost when spinning 360° |
-| **4 Cardinal Spawn Gates** | `13.5m → 15.0m` | ~10 seconds walk time for Normal Zombie, ~4.5s for Runner | Gives fair reaction time once spatial audio + lantern trigger |
-| **Outer Backdrop / Horizon** | `25m → 45m` | Stylized forest silhouettes, purple crystal ridge in distance | Rich world scale at near-zero GPU cost |
-
-### Fusion Adjacency Pairs (6-Plot Ring)
-- `Plot 1 ↔ Plot 2` (NE), `Plot 3 ↔ Plot 4` (SE/S), `Plot 5 ↔ Plot 6` (W/NW) — every player immediately spots **two natural pairs** around them without rotating awkwardly.
+| **Porch Sanctuary** | `0m → 1.2m` | Safe standing/seated deck | Easy step/dodge without artificial walking |
+| **House Door Behind You** | `2.2m` behind | Clearly visible when you glance back | **PvZ win/loss stake** (glowing orange heart lantern dims when hit) |
+| **Front Soil Row (Plots 1–2)** | `1.8m → 2.4m` ahead | Arm's reach / short cozy seed toss | Natural starter planting + easiest **Frozen Lightning** pair |
+| **Outer Soil Row (Plots 3–6)** | `3.5m → 5.5m` ahead | Gentle arc toss or point-to-plant | Full **PvZ lane defense** + second fusion pair |
+| **Far Garden Gate** | `14m` ahead | ~10s Normal walk · ~4.5s Runner | Clear readable threat horizon |
+| **Side Flank Gates (L/R)** | `11m` sides | Activate from Wave 2–4 | Exciting 180°–360° awareness without overwhelming Wave 1! |
 
 ---
 
-## 2. Diegetic VR HUD Specification
+## 3. Diegetic VR HUD (Simple & Readable)
 
-*Rule: No floating flat health bars glued to the player's face (causes eye strain & breaks VR immersion).*
-
-| HUD Element | Anchor Location | Visual State Mapping | Readability Target |
-|---|---|---|---|
-| **Player Health** | Left wrist **Vine Bracelet** (5 glowing leaf segments) + subtle peripheral hit vignette | `5–4` green → `3–2` amber → `1` blinking orange/red | Glanceable in `< 0.3s` |
-| **Energy Counter** | Floating softly above **Left Belt Seed Pouch** (`40°` downward glance) | Glowing orange orb icon + crisp bold `Sans` integer | Always stays sharp at `0.6m` |
-| **Seed Blaster Charge** | Embedded **5-bar Crystal Gauge** on top-rear of weapon barrel | Bright orange-green when full → dims rapidly when cooling | Zero UI clutter; right along aim line |
-| **360° Threat Lanterns** | 4 named gate lanterns (`N/E/S/W`) + tall subtle light pillar beam | Warm steady orange = clear · Flickering **electric purple** = active spawn | Seen effortlessly in peripheral vision |
-| **Plant Status** | Directly on plant mesh | Healthy = bright upright · Low HP = gentle droop + purple flicker · Fusion Ready = humming blue-purple arc between pair | Instant world-level feedback |
-| **Adaptation Indicator** | Above mutated zombie + brief soft horn | Glowing **purple crystal halo** on shoulders | Tells players *"They adapted!"* |
-| **Score / End Totem** | Carved floating **Heartbloom Stone Totem** (`2.8m` ahead after Wave 5) | Score, Hybrids Created, Adaptation Grade (`B/A/S`), Unlock Card, `ENDLESS` / `GARDEN LAB` shootable pods | Shareable Victory Screenshot frame! |
+| Information | Location in VR | Visual Design |
+|---|---|---|
+| **Player HP** | Left wrist **Vine Bracelet** (5 green leaf segments) | Green → amber → blinking orange on low HP |
+| **House Door HP** | Glowing **Porch Lantern** + subtle small icon on doorway | Warm orange = safe · cracked/pulsing purple = zombie banging door! |
+| **Energy Resource** | Floating above **Left Belt Seed Pouch** | Glowing orange orb icon + bold crisp number |
+| **Blaster Charge** | Built-in **5-bar Crystal Gauge** on back of Seed Blaster | Orange-green bars recharge smoothly |
+| **Wave / Day-Night** | **The Sky Itself** + 1 tiny wooden porch post sign (`Day` / `Wave 1–5`) | Instant glance without cluttering your eyes |
+| **Incoming Lane Alert** | Purple glow on active gate lantern + **`Flicker`** zipping toward flank | Crystal-clear peripheral threat cues |
+| **Pause / Exit Card** | Floating carved wooden menu (`Y` button) | `RESUME` · `RECENTER` · `RESTART` · `BEDROOM MENU` · `EXIT GAME` |
 
 ---
 
-## 3. VR Comfort, Motion & Accessibility Checklist
+## 4. VR Comfort & Accessibility (Quest 2 Friendly)
 
-- **Default Mode:** Roomscale / Standing 360° **OR** Seated 360° (auto-height calibration on first frame).
-- **Turn Options:** Snap Turn `30°` / `45°` (default `45°` on Right stick) · Optional Smooth Turn for VR veterans.
-- **No Forced Camera:** Never shake, pan, or rotate the player's camera programmatically.
-- **Edge Hit Vignette:** Soft, brief translucent peripheral pulse (`0.2s` max) — never flashes rapidly (photosensitivity safe).
-- **Colorblind-Friendly Differentiation:** Pair every color cue with a **distinct shape**:
-  - Healthy / Economy (`Orange`) → Round orb / smooth petals
-  - Frost (`Cyan`) → Sharp geometric crystal
-  - Electric (`Purple-Blue`) → Jagged crackling line
-  - Rotfall Threat (`Electric Purple`) → Spiky shards / pulsing rift ring
-- **Pause Anytime:** Left `Y` button opens a soft floating pause card with `RESUME`, `RECENTER`, `SNAP ANGLE`, `HANDEDNESS`, `MASTER / SFX VOLUME`.
-- **Audio Clarity:** Full 3D HRTF spatializer enabled on all zombie footsteps, groans, twigs, and gate rifts — essential for fair 360° play even without turning constantly.
+- Works cleanly **Standing OR Seated** (auto height calibration on start).
+- **Snap Turn** (`30°` / `45°` default) + optional Smooth Turn; never force-rotates or shakes camera.
+- **Smooth Eyelid Blink Fade** (`0.8s`) between `Bedroom_Hub` ↔ `GardenArena` (feels dreamy AND eliminates jarring cuts!).
+- **Colorblind-safe shapes:** Round orange orbs = Energy, geometric cyan crystals = Frost, jagged purple arcs = Electric, spiky purple shards = Threat.
+- **Full 3D Mono Spatial Audio** for behind/side zombies + soft directional audio ping if a zombie reaches your house door.

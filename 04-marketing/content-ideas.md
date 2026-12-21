@@ -25,6 +25,12 @@ Short Gameplay Videos → Landing Page & 30s Trailer → Demo / Beta + Discord �
 
 ## Ready-to-Film Short Video Scripts *(15–25 Seconds Each)*
 
+### Short #0 — *"I went to sleep in VR and woke up inside Plants vs Zombies!"* (Scenes 0–2)
+- **0–3s (Hook):** Cozy bedroom → hand taps bed pillow → blinking eyelids close. Caption: *"I went to sleep in VR…"*
+- **3–8s:** Open onto sunny empty dirt yard → plant seeds → grass spreads & Sunflowers bloom!
+- **8–14s:** Sky flips **electric purple** → zombies march straight at your house porch → draw **Seed Blaster**!
+- **14–18s (CTA):** *"Building ZOMBIEVERSE — free Quest 2 dream garden VR game! Follow to playtest."*
+
 ### Short #1 — *"Never ignore a sound behind you in VR"* (Scene #4)
 - **0–2s (Hook):** Player aiming forward confidently. Caption: *"I thought I cleared the wave..."*
 - **2–6s:** Sharp twig snap behind ear → rapid 180° whip spin → hunched **Runner** charging straight at camera!

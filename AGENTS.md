@@ -75,27 +75,29 @@ These five systems define ZOMBIEVERSE's identity:
 
 ---
 
-## 5. Game Modes & MVP Scope
+## 5. Game Flow, Modes & MVP Scope
+
+### Locked Dream Loop (v3 — Proper Start-to-Exit Game)
+`Bedroom_Hub` (Menu, Sleep pillow, Alarm clock Exit, Windowsill flower trophies) → **Day** (Plant & bloom empty house yard) → **Dusk** (Dream shifts electric purple, draw Seed Blaster) → **Night** (First-person PvZ VR defense: guard the **House Door**, shoot, plant, fuse, outsmart adaptive zombies, beat **The Root-Crusher**) → **Dawn Bloom** → **Wake Up in sunny Bedroom** (Score, flower trophy, Replay / Peaceful Garden / Exit).
 
 ### Full Vision Modes
-1. **Story Mode** — Campaign with chapters, objectives, new environments, and boss fights.
+1. **Dream Nights (Story Progression)** — Night 1 (Empty Yard, `MVP`), Night 2 (Glasshouse), Night 3 (Stormy Porch).
 2. **Endless Survival** — Escalating infinite waves for high scores and mastery.
-3. **Garden Evolution** — Sandbox-style growing, experimenting, combining plants, and building defenses.
+3. **Peaceful Garden Mode** — Sunny daytime dream with zero zombies — plant, bloom & experiment.
 4. **Boss Challenge** — Set-piece encounters combining VR shooting, movement, and strategic plant fusion.
 
 ### First Playable Version (MVP) — Strict Scope
 | Component | MVP Scope |
 |---|---|
-| Environment | 1 garden arena |
-| Weapons | 1 primary physical VR gun |
-| Zombies | 3 types |
-| Plants | 3 base types |
-| Hybrid Plants | 2 predefined combinations |
-| Waves | 5 waves |
-| Boss | 1 boss |
-| Game Mode | Survival |
-| VR Interaction | Controller shooting + physical seed planting |
-| Progression | Score + unlockable upgrades (local save) |
+| Environments | 1 tiny `Bedroom_Hub` + 1 `GardenArena` (house porch + empty yard → blooms!) |
+| Weapons | 1 primary physical VR gun (`Seed Blaster`) |
+| Zombies | 3 types (`Normal`, `Runner`, `Plant Destroyer`) + adaptive modifier |
+| Plants | 3 base types (`Sunflower`, `Ice Flower`, `Electric Vine`) |
+| Hybrid Plants | 2 predefined combinations (`Frozen Lightning`, `Storm Bloom`) |
+| Phases & Waves | Peaceful Day planting → Dusk → 5 Night waves ending with **The Root-Crusher** |
+| Lose / Win / Exit | Player HP or **House Door HP** = 0 (`Nightmare` wake-up); Beat boss = `Dawn Bloom` wake-up + windowsill flower; clean `EXIT` |
+| VR Interaction | Pillow sleep, controller shooting, physical seed planting, pat `Flicker` |
+| Progression | Local offline save (score, flower trophy, unlocks) |
 
 **MVP Success Criteria:**
 - Starts and completes a full 5-wave session without crashing.

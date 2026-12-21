@@ -1,103 +1,94 @@
-# Story & World Bible
+# Story & World Bible — Dream Garden Edition
 
-> **Status:** Detailed Draft v2 — ready to review, trim, or customize.  
+> **Status:** Locked v3 — Built around **your exact vision**: *Sleep in a cozy room → wake up in an empty garden with a house → plant & bloom it → hunt zombies & guard the house (First-Person PvZ VR) → win & wake up with a real ending.*  
 > **Tagline:** *The Garden That Fights Back*  
-> **Narrative Rule:** Tell 90% of the story through **environment, light, plant behavior, and sound** — zero long cutscenes or text walls in VR.
+> **Narrative Rule:** Super simple, heartfelt, zero-cutscene VR storytelling. Anyone understands the game in **3 seconds**.
 
 ---
 
-## 1. High-Concept Premise
+## 1. The Core Premise (In One Breath)
 
-When a violet-glowing spore meteor called **The Rotfall** shattered the sky above the valley, every plant, fence, and body caught in its fallout began mutating into a relentless, hive-adaptive horde. One hidden sanctuary survived: **The Core Garden**, protected by the pulsing amber roots of the **Heartbloom Tree**.
-
-You awaken inside the sanctuary as the **Last Plant Guardian**. With a bio-mechanical **Seed Blaster** in one hand and a living **Seed Pouch** on your belt, you don't just survive waves — you cultivate a living ecosystem that fights, evolves, and adapts alongside you as the Rotfall horde learns every trick you rely on.
+You go to sleep inside your quiet bedroom and wake up inside a vivid dream: standing on the front porch of a simple cozy house facing an **empty dirt garden**. You **plant seeds to make it grow and bloom** — until dusk falls, the dream twists electric purple, and **zombies march toward your house**. Guard the porch, fuse hybrid plants, hunt the horde yourself in first-person VR, beat the giant boss, and **wake back up to morning light**… *with a single glowing flower sitting on your bedroom windowsill.*
 
 ---
 
-## 2. World Timeline (Backstory)
+## 2. The Complete Dream Loop (Proper Game — Start to Exit)
 
-| Era | Event | Visual Echo Seen in the Arena |
-|---|---|---|
-| **Before the Fall** | The valley was a terraced botanical sanctuary tended by the **Rootkeepers**. | Carved stone garden arches, brass watering pipes, tiled courtyard mosaic, warm lanterns. |
-| **Day 0 — The Rotfall** | A fractured electric-purple meteor impacted the outer crater, unleashing **Mycelial Spores**. | Purple crystal scars glowing in distant background cliffs; fallen broken greenhouse glass. |
-| **The Withering** | Spores animated dead timber, soil, and forgotten caretakers into the **Rot-Horde**. | Twisted purple vines creeping over outer stone gates; moss-covered zombie silhouettes. |
-| **The Awakening (Now)** | Only **The Heartbloom Tree** resists full corruption, generating pure orange **Solar Sap**. You rise at its center ring. | Warm amber canopy overhead contrasting sharply against creeping purple fog outside the walls. |
+```mermaid
+flowchart LR
+    A["1. Cozy Bedroom\n(Main Menu · Sleep)"] --> B["2. Empty Garden\n(Day · Plant & Bloom)"]
+    B --> C["3. Dusk Shift\n(Dream Turns Purple)"]
+    C --> D["4. Night Defense\n(PvZ VR · Guard House)"]
+    D --> E["5. Dawn Bloom\n(Victory!)"]
+    E --> F["6. Wake Up in Bedroom\n(Flower Trophy · Replay · Exit)"]
+```
 
----
-
-## 3. Tone & Emotional Pillars
-
-- **Playful Comic-Fantasy Tension** — Colorful, tactile, readable, *exciting rather than depressing*. Think animated adventure movie meets high-energy VR survival.
-- **3 Emotional Beats Every Run:**
-  1. **Wonder** — Sunlight, sprouting plants, floating golden orbs, watching two plants twist together and fuse.
-  2. **Oh-No Panic!** — A twig snapping directly behind your ear, a purple rift cracking open at a blind gate, a 3×-tall stump boss smashing the hedge.
-  3. **Triumph** — Clearing a wave with a smart hybrid chain, watching purple corruption bloom back into bright flowers in real time.
+- **Start:** Touch/tap the **bed pillow** (or click `PLAY`) in your bedroom to fall asleep.
+- **Pause:** Left `Y` button opens a simple wooden floating menu (`RESUME` · `RECENTER` · `RESTART` · `WAKE UP / MENU` · `EXIT`).
+- **Win:** Survive Waves 1–5 and defeat **The Root-Crusher** → watch **Dawn Bloom** explode across the yard → wake gently in the sunlit bedroom with a **new glowing flower on your windowsill**.
+- **Lose (Nightmare):** If Player HP or **House Door HP** hits `0` → soft fade, jolt awake in your bedroom (`"It was just a nightmare… try again!"`) → `SLEEP AGAIN` / `EXIT`.
+- **Proper Exit:** Tap the **alarm clock** on your nightstand or hit `EXIT GAME` cleanly.
 
 ---
 
-## 4. Cast, Factions & Key Props
+## 3. Characters & Key Locations
 
-### The Protagonist — *The Last Plant Guardian*
-- Silent first-person VR hero (no voice required — keeps player immersion high and localization simple).
-- **Right Hand (Dominant):** Wields the **Seed Blaster** — stylized carved-wood & glowing-amber energy sidearm with a diegetic crystal charge bar.
-- **Left Hand (Off-Hand):** Wears the **Bio-Glove** with a soft **Vine Health Bracelet** around the wrist; grabs seeds from the belt pouch, swipes floating energy orbs, and triggers plant fusions.
-- **Belt (Waist Anchor):** Living leather-and-leaf **Seed Pouch** holding glowing seed pods for quick physical grabbing.
+### Location 1 — *The Cozy Bedroom* (`Bedroom_Hub` — Menu & Ending)
+- Small, warm, inviting room (super low poly — instant load on Quest 2!).
+- **Bed + Glowing Pillow** → Start / Sleep into the dream.
+- **Wide Window** → Shows calm moonlit empty yard before play; shows **golden blooming sunlight** after victory!
+- **Nightstand Alarm Clock** → Clean `EXIT GAME`.
+- **Windowsill Trophy Shelf** → Starts empty; **every dream victory leaves a real flower behind** *(the "Was it really just a dream?" twist!)*.
 
-### Guide Character — **`Flicker`** *(Locked MVP Default)*
-- A tiny floating golden firefly-bud companion (size of a tennis ball) that gently guides first-time players during Waves 1–2 only:
-  - Circles the empty soil ring when it wants you to plant your first Sunflower.
-  - Bobs toward the North Archway right before the first zombie enters.
-  - Draws a glowing arc between **Ice Flower** and **Electric Vine** when fusion becomes ready.
-  - Retreats to hover near the Heartbloom Tree during full combat so it never blocks your aim.
+### Location 2 — *The Dream House & Empty Garden* (`GardenArena`)
+- **Simple Cozy House** sits right behind you — its **Front Porch Door** is what you protect!
+- **Empty Dirt Yard** sits straight ahead in **3–5 clear PvZ-style lanes** bordered by a wooden fence & deep-green hedges (with side/back flank gates opening on Wave 4 for 360° excitement!).
+- During the peaceful **Day Phase**, planting makes the dead dirt **visibly spread green grass and bloom**.
 
-### The Antagonist Force — *The Rotfall Horde*
-- Not mindless generic zombies — they are **ecosystem parasites** connected by a faint purple spore pulse.
-- Every fallen zombie breaks down into **glowing compost dust** that visibly feeds nearby soil rings.
-- When you repeat the same tactic too often, the hive sends **mutated variants** glowing with electric-purple shoulder crystals (signaling adaptation visually).
+### You — *The Dreamer / Gardener*
+- First-person VR hands:
+  - **Left Hand:** Living **Seed Pouch** belt + **Vine Health Bracelet** on wrist.
+  - **Right Hand:** Wooden-amber **Seed Blaster** *(appears cleanly when Dusk begins, or usable right away to pop floating `START` / target pods)*.
 
-### The Heartbloom Tree *(Core Sanctuary Landmark)*
-- Towering stylized tree anchoring the South-East edge of the Courtyard Sanctuary behind/near the player.
-- **Visual Health Bar of the World:**
-  - Healthy → Golden canopy, drifting pollen, warm humming chord.
-  - Damaged/Pressured → Lower petals dim, faint purple veins climb the lower bark, low resonant drone.
-  - Critical → Rapid orange heartbeat pulse at the trunk core.
+### Guide Companion — **`Flicker`**
+- Tiny golden firefly-bud floating beside the porch:
+  - Waves peacefully over empty soil plots during **Day Planting**.
+  - Hides behind your shoulder & zips toward sneaking flank zombies at **Night**.
+  - Touch **`Flicker`** with your empty hand during breathers for a happy chime + small energy spark!
 
----
-
-## 5. Dynamic World States (Exact Visual Shifts)
-
-| World State | Trigger Condition | Sky / Sun | Fog | Ground & Flora | Lanterns | Audio Layer |
-|---|---|---|---|---|---|---|
-| **Thriving** | Start of run, after Wave 5 victory, or high garden health | Bright warm teal-gold morning sky | Light golden haze at 35m | Deep green grass, swaying bright buds, floating amber pollen | Warm orange steady glow | Soft breeze, gentle chimes, distant birdsong |
-| **Contested** | Waves 2–3, or ≥2 plants damaged | Late amber dusk with faint violet horizon bands | Thicker slate-purple at 22m | Thin electric-purple veins creep inward from gates; hedges rustle | Slight flicker; active gate flashes purple | Faster wind, wooden creaks, distant low pulse |
-| **Critical** | Wave 4–5, Boss active, or Heartbloom < 35% | Deep electric-purple twilight with bright orange rim light | Tight violet mist at 15m | Cracked soil glows faint purple; surviving plants glow intensely to stand out | Perimeter lanterns shift purple; warning pulses | Deep tectonic rumble, subtle heartbeat pulse near damaged plots |
-| **Dawn Bloom** | Boss defeated | Rapid sunrise sweep from purple → gold | Clears to crystal-clear warm haze | Dead vines explode into blooming flowers across 360° arena | Golden celebratory flare | Uplifting harmonic swell + sparkling wind chimes |
+### The Zombies — *Nightmare Garden Intruder Horde*
+- Playful stylized cartoon-fantasy zombies (mossy coats, upside-down flowerpots, watering cans — **fun & readable, never grim horror**).
+- Clear simple goal: **shamble down the garden lanes and break into your House Door** (or lunge at you if you stand right in their path!).
+- When they sense you relying on one lane or one plant, they glow with **electric-purple dream-mutation crystals** (*"The nightmare is adapting!"*).
 
 ---
 
-## 6. Full 4-Chapter Story Mode Arc
+## 4. Dynamic Dream States (Exact Visual Mood Shifts)
 
-| Chapter | Title & Arena | Scope | Beginning | Escalation / Twist | Boss Climax & Ending |
-|---|---|---|---|---|---|
-| **Ch. 1** | **First Bloom** — *The Courtyard Sanctuary* | **MVP** | You wake beside the Heartbloom Tree, plant your first Sunflower, and push back a lone scout. | At Wave 3, you discover plant fusion; at Wave 4, **Adaptive Zombies** arrive sporting glowing purple spores countering your favorite lane. | **The Root-Crusher** smashes through the far hedge. Defeating it triggers **Dawn Bloom**, revealing a faint purple signal beam beyond the greenhouse wall. |
-| **Ch. 2** | **Quiet Shadows** — *The Conservatory Ruins* | `LATER` | You step into a shattered glasshouse overgrown with tall planters and iron arches. | **Sneaker** zombies hide behind broken glass walls and planters, forcing head-peeking and corner checks. Unlock **Fire Bloom** & **Solar Flame**. | **Hollow Vine-Stalker** stalks between pillars and ambushes from shadows; lighting lanterns exposes it. Ending uncovers the terraced valley beyond. |
-| **Ch. 3** | **Storm Over the Soil** — *The Terraced Ravine* | `LATER` | High winds whip across multi-level stone terraces fed by rain channels. | Heavy **Adaptive** packs aggressively shield against your top weapon and rush your top hybrid. Unlock **Shield Root**, **Healing Mushroom** & **Regeneration Barrier**. | **Spore Conductor** supercharges rain puddles with electric-purple arcs; players combine barriers + ranged fire + fusion chains to sever its coils. |
-| **Ch. 4** | **Heart of the Rotfall** — *The Crater Garden* | `LATER` | Inside the glowing impact crater where the purple meteor still pulses at the core. | Full evolving ecosystem assault using every zombie type & environmental shift simultaneously. | **The Overgrowth Monarch** (3-phase finale). Purifying it turns the crater into a radiant living forest, opening **Endless Garden** mastery. |
-
----
-
-## 7. Environmental Storytelling Props (Zero Text Needed)
-
-- **Chalk/Carved Symbol Pedestal** near the North Gate showing simple carved icons: `Seed → Plant`, `Plant + Plant → Lightning`.
-- **Broken Wheelbarrow & Brass Watering Can** overturned near the West Orchard Fence (suggests the former caretakers fled in a hurry).
-- **Cracked Glasshouse Panes** glistening purple on the East side (foreshadows Chapter 2).
-- **Old Stone Fountain Basin** on the South side filled with pulsing violet puddles instead of water.
-- **Tactile Soil Rings** with glowing rune borders that naturally guide the player's eyes to every plantable spot.
+| Phase / State | Sky & Sun | Garden Ground | Porch Lantern | Audio Mood |
+|---|---|---|---|---|
+| **Bedroom (Before Play)** | Calm starry night outside window | Quiet empty silhouettes | Warm bedside lamp (`#F28C28`) | Soft ticking clock, faint breeze |
+| **Day — Plant & Bloom** | Bright sunny morning sky | Empty dirt → **spreading green grass & sprouts!** | Warm golden glow | Cheerful birdsong, soft marimba |
+| **Dusk — Dream Shift** | Amber sunset → violet haze | Purple mist creeps past the outer fence gate | Flips **electric purple** | Breeze stops → low hum → distant groan |
+| **Night — Hunt & Guard** | Deep twilight purple + bright orange rim light | Active purple rifts on spawning gates; plants glow brightly | Pulses purple on active threat lane | Spatial footsteps, zaps, snappy blaster pops |
+| **Dawn Bloom — Victory!** | Rapid golden sunrise sweep | Every plot & hedge explodes into blooming flowers! | Bright golden celebratory glow | Uplifting sunrise swell + chimes |
+| **Bedroom (Morning After)** | Crisp morning sunlight pours in | New glowing **Dream Flower** sits on windowsill! | Warm sunny room | Peaceful birdsong + gentle chime |
 
 ---
 
-## 8. Story Status *(Locked Balanced Adventure Default — Easy to Edit Later)*
+## 5. Multi-Night Progression (Future Expansion Plan)
 
-- **Locked Working Names:** `The Rotfall`, `Heartbloom Tree`, `Core Garden`, `Seed Blaster`, `Flicker`
-- **Guide Companion:** `Flicker` enabled for Waves 1–2 onboarding (retreats to Heartbloom Tree during heavy combat)
-- **Tone:** **Balanced Adventure** *(colorful comic-fantasy tension — welcoming & clip-worthy)*
+| Dream Night | Scope | Setting Twist | New Unlock / Windowsill Flower |
+|---|---|---|---|
+| **Night 1 — Empty Yard** | **MVP** | Simple house porch + empty dirt yard + `Sunflower`, `Ice Flower`, `Electric Vine` + **`Frozen Lightning` & `Storm Bloom`** + **Root-Crusher Boss** | **Glowing Sunflower** on windowsill |
+| **Night 2 — Glasshouse Night** | `LATER` | Expanded side greenhouse + **Sneaker** zombies hiding behind planters + `Fire Bloom` & `Solar Flame` | **Crystal Ice / Ember Bud** on windowsill |
+| **Night 3 — Stormy Porch** | `LATER` | Rainy dream wind + heavy Adaptive packs + `Shield Root`, `Healing Mushroom` & `Regeneration Barrier` | **Glowing Shield Root** on windowsill |
+| **Peaceful Garden Mode** | `LATER` | Endless sunny Day dream with **zero zombies** — just plant, bloom & experiment | Unlocks cozy Sandbox flowerbed |
+
+---
+
+## 6. Why Players Will Remember This (Emotional Micro-Moments)
+
+1. **"It Was Empty… I Built This!"** — Starting with bare dirt and personally turning it green before the fight makes you *actually care* about protecting your plants and house.
+2. **Funny/Sweet Zombie Touches** — One zombie tilts its watering can over an empty plot before attacking; when the boss falls, **one lone flowerpot rolls to your porch and sprouts a tiny daisy**.
+3. **The Windowsill Reveal** — Waking up in the real bedroom to see the **exact flower you saved inside the dream** glowing beside your bed makes players smile and replay instantly.
